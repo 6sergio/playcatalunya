@@ -4,6 +4,7 @@ export type Locale = 'es' | 'ca';
 
 export interface Translations {
   localeCode: string;
+  pageTitle: string;
   radarBadge: string;
   heroTitle: string;
   heroSubtitle: string;
@@ -16,16 +17,23 @@ export interface Translations {
   weeklyLeaguesBtn: string;
   storesDirectoryBtn: string;
   exportIcsBtn: string;
-  competitiveOnlyBtn: string;
+  shareFilterBtn: string;
+  copiedToast: string;
   statsCups: string;
   statsChallenges: string;
   statsPrereleases: string;
   statsStores: string;
+  upcomingStripTitle: string;
+  todayBadge: string;
+  inDays: (n: number) => string;
   filterGame: string;
   filterEvents: string;
   filterAll: string;
   filterAllStores: string;
   filterAllCatalunya: string;
+  favoritesOnly: string;
+  hidePastLabel: string;
+  clearFilters: string;
   searchPlaceholder: string;
   resultsLabel: string;
   viewCalendar: string;
@@ -43,7 +51,6 @@ export interface Translations {
   loadingText: string;
   footerDisclaimer: string;
   windowLabel: string;
-  // Event modal
   detailDate: string;
   detailTime: string;
   detailLocalTimeSuffix: string;
@@ -56,22 +63,22 @@ export interface Translations {
   detailStoreInfo: string;
   openMaps: string;
   googleCalendar: string;
+  shareEventBtn: string;
   registerLink: string;
   officialLink: string;
   storeWeb: string;
   whatsappGroup: string;
   instagramLink: string;
-  // Weekly modal
+  favoriteBtn: string;
+  favoritedBtn: string;
   weeklyEyebrow: string;
   weeklyTitle: string;
   weeklySubtitle: string;
   weeklyEmpty: string;
-  // Stores directory modal
   storesEyebrow: string;
   storesTitle: string;
   storesSubtitle: string;
   filterByThisStore: string;
-  // Kinds & Provinces
   kindLabel: Record<EventKind, string>;
   kindPlural: Record<EventKind, string>;
   kindPillShort: Record<EventKind, string>;
@@ -81,42 +88,50 @@ export interface Translations {
 export const TRANSLATIONS: Record<Locale, Translations> = {
   es: {
     localeCode: 'es-ES',
+    pageTitle: 'Play Catalunya · Calendario de Torneos Play! Pokémon',
     radarBadge: 'POKÉMON CATALUNYA TOURNAMENT RADAR',
-    heroTitle: 'El calendario competitivo para la comunidad Pokémon de Catalunya',
+    heroTitle: 'Calendario competitivo Pokémon de Catalunya',
     heroSubtitle:
-      'Consulta de un vistazo todos los torneos oficiales Play! Pokémon en Barcelona, Girona, Tarragona y Lleida: Cups, Challenges, Prereleases y Ligas sincronizados desde la API oficial.',
+      'Cups, Challenges, Prereleases y Ligas oficiales en Barcelona, Girona, Tarragona y Lleida sincronizados desde el Event Locator.',
     emblemTitle: 'PLAY CAT',
     emblemSub: 'Event Locator Sync',
     emblemRegion: 'BCN · GIR · TAR · LLE',
-    syncedLabel: 'Sincronizado:',
-    lightMode: 'Modo claro',
-    darkMode: 'Modo oscuro',
-    weeklyLeaguesBtn: 'Ligas · Horario semanal',
-    storesDirectoryBtn: 'Tiendas y enlaces',
-    exportIcsBtn: 'Exportar filtro (.ics)',
-    competitiveOnlyBtn: 'Solo competitivos',
+    syncedLabel: 'Sync:',
+    lightMode: 'Claro',
+    darkMode: 'Oscuro',
+    weeklyLeaguesBtn: 'Ligas semanales',
+    storesDirectoryBtn: 'Tiendas',
+    exportIcsBtn: 'Exportar .ics',
+    shareFilterBtn: 'Compartir',
+    copiedToast: 'Enlace copiado al portapapeles',
     statsCups: 'Cups',
     statsChallenges: 'Challenges',
-    statsPrereleases: 'Prereleases',
-    statsStores: 'Tiendas CAT',
+    statsPrereleases: 'Pre',
+    statsStores: 'Tiendas',
+    upcomingStripTitle: 'Próximos torneos competitivos',
+    todayBadge: 'HOY',
+    inDays: (n) => (n === 0 ? 'HOY' : n === 1 ? 'Mañana' : `En ${n}d`),
     filterGame: 'Juego',
-    filterEvents: 'Eventos',
+    filterEvents: 'Tipo',
     filterAll: 'Todos',
     filterAllStores: 'Todas las tiendas',
     filterAllCatalunya: 'Toda Catalunya',
+    favoritesOnly: 'Favoritas',
+    hidePastLabel: 'Ocultar pasados',
+    clearFilters: 'Limpiar',
     searchPlaceholder: 'Buscar tienda o ciudad...',
-    resultsLabel: 'resultados',
+    resultsLabel: 'eventos',
     viewCalendar: 'Calendario',
-    viewList: 'Lista',
+    viewList: 'Agenda',
     todayBtn: 'Hoy',
     prevMonthAria: 'Mes anterior',
     nextMonthAria: 'Mes siguiente',
     weekdaysShort: ['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'],
     weekdaysFull: ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado', 'Domingo'],
     moreEvents: (n) => `+${n} más`,
-    noEventsTitle: 'No hay torneos próximos con los filtros seleccionados',
+    noEventsTitle: 'No hay torneos con los filtros seleccionados',
     noEventsSubtitle:
-      'Prueba a activar más tipos de evento (Cups, Challenges, Ligas) o cambiar la provincia o tienda seleccionada.',
+      'Activa más tipos de evento (por ejemplo Ligas), cambia la provincia o limpia los filtros activos.',
     eventsCount: (n) => `${n} evento(s)`,
     dayEventsSubtitle: (n) => `Eventos del día · ${n} programado(s)`,
     loadingText: 'Cargando eventos oficiales de Catalunya...',
@@ -133,23 +148,26 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
     detailStatusPrefix: 'Estado Play! Pokémon:',
     detailAddress: 'Dirección',
     detailStoreInfo: 'Información de la tienda',
-    openMaps: 'Abrir en Google Maps',
+    openMaps: 'Google Maps',
     googleCalendar: 'Google Calendar',
+    shareEventBtn: 'Copiar enlace',
     registerLink: 'Preinscripción',
     officialLink: 'Play! Pokémon',
     storeWeb: 'Web tienda',
     whatsappGroup: 'WhatsApp',
     instagramLink: 'Instagram',
+    favoriteBtn: 'Favorita',
+    favoritedBtn: 'En favoritas',
     weeklyEyebrow: 'Horario fijo detectado · Tiendas Play! Pokémon Catalunya',
     weeklyTitle: 'Ligas Semanales · Toda Catalunya',
     weeklySubtitle:
-      'Referencia rápida de ligas recurrentes generada desde los datos oficiales. Filtra por provincia si lo necesitas y pulsa cualquier tienda para abrir Google Maps.',
+      'Referencia rápida de ligas recurrentes generada desde los datos oficiales. Filtra por provincia y pulsa cualquier tienda para abrir Google Maps.',
     weeklyEmpty: 'Sin ligas fijas',
     storesEyebrow: 'Directorio comunitario · 4 provincias',
     storesTitle: 'Tiendas Play! Pokémon en Catalunya',
     storesSubtitle:
-      'Accesos directos a webs, preinscripciones, grupos de WhatsApp, Instagram y mapas de todas las tiendas activas.',
-    filterByThisStore: 'Ver sus torneos',
+      'Marca tus tiendas habituales con ⭐ para filtrarlas en 1 clic, o abre directamente su web, Instagram, WhatsApp y mapa.',
+    filterByThisStore: 'Ver torneos',
     kindLabel: {
       Cup: 'League Cup',
       Challenge: 'League Challenge',
@@ -164,7 +182,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
     },
     kindPillShort: {
       Cup: 'Cup',
-      Challenge: 'Chal.',
+      Challenge: 'Chal',
       Prerelease: 'Pre',
       League: 'Liga',
     },
@@ -178,42 +196,50 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
   },
   ca: {
     localeCode: 'ca-ES',
+    pageTitle: 'Play Catalunya · Calendari de Tornejos Play! Pokémon',
     radarBadge: 'POKÉMON CATALUNYA TOURNAMENT RADAR',
-    heroTitle: 'El calendari competitiu per a la comunitat Pokémon de Catalunya',
+    heroTitle: 'Calendari competitiu Pokémon de Catalunya',
     heroSubtitle:
-      'Consulta d’un cop d’ull tots els tornejos oficials Play! Pokémon a Barcelona, Girona, Tarragona i Lleida: Cups, Challenges, Prereleases i Lligues sincronitzats des de l’API oficial.',
+      'Cups, Challenges, Prereleases i Lligues oficials a Barcelona, Girona, Tarragona i Lleida sincronitzats des de l’Event Locator.',
     emblemTitle: 'PLAY CAT',
     emblemSub: 'Event Locator Sync',
     emblemRegion: 'BCN · GIR · TAR · LLE',
-    syncedLabel: 'Sincronitzat:',
-    lightMode: 'Mode clar',
-    darkMode: 'Mode fosc',
-    weeklyLeaguesBtn: 'Lligues · Horari setmanal',
-    storesDirectoryBtn: 'Botigues i enllaços',
-    exportIcsBtn: 'Exportar filtre (.ics)',
-    competitiveOnlyBtn: 'Només competitius',
+    syncedLabel: 'Sync:',
+    lightMode: 'Clar',
+    darkMode: 'Fosc',
+    weeklyLeaguesBtn: 'Lligues setmanals',
+    storesDirectoryBtn: 'Botigues',
+    exportIcsBtn: 'Exportar .ics',
+    shareFilterBtn: 'Compartir',
+    copiedToast: 'Enllaç copiat al porta-retalls',
     statsCups: 'Cups',
     statsChallenges: 'Challenges',
-    statsPrereleases: 'Prereleases',
-    statsStores: 'Botigues CAT',
+    statsPrereleases: 'Pre',
+    statsStores: 'Botigues',
+    upcomingStripTitle: 'Propers tornejos competitius',
+    todayBadge: 'AVUI',
+    inDays: (n) => (n === 0 ? 'AVUI' : n === 1 ? 'Demà' : `En ${n}d`),
     filterGame: 'Joc',
-    filterEvents: 'Esdeveniments',
+    filterEvents: 'Tipus',
     filterAll: 'Tots',
     filterAllStores: 'Totes les botigues',
     filterAllCatalunya: 'Tota Catalunya',
+    favoritesOnly: 'Preferides',
+    hidePastLabel: 'Ocultar passats',
+    clearFilters: 'Netejar',
     searchPlaceholder: 'Cercar botiga o ciutat...',
-    resultsLabel: 'resultats',
+    resultsLabel: 'esdeveniments',
     viewCalendar: 'Calendari',
-    viewList: 'Llista',
+    viewList: 'Agenda',
     todayBtn: 'Avui',
     prevMonthAria: 'Mes anterior',
     nextMonthAria: 'Mes següent',
     weekdaysShort: ['Dl', 'Dm', 'Dc', 'Dj', 'Dv', 'Ds', 'Dg'],
     weekdaysFull: ['Dilluns', 'Dimarts', 'Dimecres', 'Dijous', 'Divendres', 'Dissabte', 'Diumenge'],
     moreEvents: (n) => `+${n} més`,
-    noEventsTitle: 'No hi ha tornejos propers amb els filtres seleccionats',
+    noEventsTitle: 'No hi ha tornejos amb els filtres seleccionats',
     noEventsSubtitle:
-      'Prova d’activar més tipus d’esdeveniment (Cups, Challenges, Lligues) o canviar la província o botiga.',
+      'Activa més tipus d’esdeveniment (per exemple Lligues), canvia la província o neteja els filtres.',
     eventsCount: (n) => `${n} esdeveniment(s)`,
     dayEventsSubtitle: (n) => `Esdeveniments del dia · ${n} programat(s)`,
     loadingText: 'Carregant esdeveniments oficials de Catalunya...',
@@ -230,13 +256,16 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
     detailStatusPrefix: 'Estat Play! Pokémon:',
     detailAddress: 'Adreça',
     detailStoreInfo: 'Informació de la botiga',
-    openMaps: 'Obrir a Google Maps',
+    openMaps: 'Google Maps',
     googleCalendar: 'Google Calendar',
+    shareEventBtn: 'Copiar enllaç',
     registerLink: 'Preinscripció',
     officialLink: 'Play! Pokémon',
     storeWeb: 'Web botiga',
     whatsappGroup: 'WhatsApp',
     instagramLink: 'Instagram',
+    favoriteBtn: 'Preferida',
+    favoritedBtn: 'A preferides',
     weeklyEyebrow: 'Horari fix detectat · Botigues Play! Pokémon Catalunya',
     weeklyTitle: 'Lligues Setmanals · Tota Catalunya',
     weeklySubtitle:
@@ -245,8 +274,8 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
     storesEyebrow: 'Directori comunitari · 4 províncies',
     storesTitle: 'Botigues Play! Pokémon a Catalunya',
     storesSubtitle:
-      'Accessos directes a webs, preinscripcions, grups de WhatsApp, Instagram i mapes de totes les botigues actives.',
-    filterByThisStore: 'Veure els seus tornejos',
+      'Marca les teves botigues habituals amb ⭐ per filtrar-les en 1 clic, o obre directament la web, Instagram, WhatsApp i mapa.',
+    filterByThisStore: 'Veure tornejos',
     kindLabel: {
       Cup: 'League Cup',
       Challenge: 'League Challenge',
@@ -261,7 +290,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
     },
     kindPillShort: {
       Cup: 'Cup',
-      Challenge: 'Chal.',
+      Challenge: 'Chal',
       Prerelease: 'Pre',
       League: 'Lliga',
     },

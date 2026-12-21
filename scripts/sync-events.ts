@@ -476,9 +476,13 @@ async function main() {
   for (const raw of collection.events) {
     const clean = normalizeApiEvent(raw, config.aliases);
     if (!clean) continue;
-    const key = clean.id || `${clean.date}-${clean.time}-${clean.store}-${clean.type}-${clean.game}`;
-    if (!dedup.has(key)) {
-      dedup.set(key, clean);
+    // Deduplicate identical same-store + same-date + same-time + same-type + same-game entries
+    const semanticKey = `${clean.date}|${clean.time}|${clean.store}|${clean.type}|${clean.games.join(',')}`;
+    const existing = dedup.get(semanticKey);
+    if (!existing) {
+      dedup.set(semanticKey, clean);
+    } else if (!existing.details && clean.details) {
+      dedup.set(semanticKey, clean);
     }
   }
 

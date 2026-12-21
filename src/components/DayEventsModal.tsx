@@ -17,10 +17,10 @@ export function DayEventsModal({ isoDate, events, t, onClose, onSelectEvent }: D
       <div className="modal-box" onClick={(e) => e.stopPropagation()}>
         <div className="modal-head">
           <div>
-            <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
+            <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
               {t.dayEventsSubtitle(events.length)}
             </div>
-            <h2 className="font-display" style={{ margin: '4px 0 0', fontSize: '1.08rem' }}>
+            <h2 className="font-display" style={{ margin: '4px 0 0', fontSize: '1.05rem' }}>
               {formatLongDate(isoDate, t.localeCode)}
             </h2>
           </div>
@@ -29,7 +29,7 @@ export function DayEventsModal({ isoDate, events, t, onClose, onSelectEvent }: D
           </button>
         </div>
 
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 9 }}>
+        <div className="modal-body" style={{ display: 'flex', flexDirection: 'column', gap: 9 }}>
           {events.map((ev) => {
             const meta = EVENT_KIND_META[ev.type];
             return (
@@ -40,14 +40,14 @@ export function DayEventsModal({ isoDate, events, t, onClose, onSelectEvent }: D
               >
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
                   <strong style={{ fontSize: '0.9rem' }}>
-                    {meta.emoji} [{ev.storeCode}] {ev.store}
+                    {meta.emoji} {ev.storeCode} · {ev.store}
                   </strong>
                   <span className="mono" style={{ fontSize: '0.8rem', color: 'var(--accent)', fontWeight: 700 }}>
                     {ev.time}
                   </span>
                 </div>
-                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-                  {t.kindLabel[ev.type]} · {ev.games.join(' / ')} · {ev.city} ({t.provinceLabel[ev.province]})
+                <div style={{ fontSize: '0.79rem', color: 'var(--text-muted)' }}>
+                  {t.kindLabel[ev.type]} · {ev.games.join(' / ')} · {ev.city} · {t.provinceLabel[ev.province]}
                   {ev.admission ? ` · ${ev.admission}` : ''}
                 </div>
               </button>

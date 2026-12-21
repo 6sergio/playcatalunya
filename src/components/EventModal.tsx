@@ -7,6 +7,8 @@ import {
   Instagram,
   MapPin,
   MessageCircle,
+  Share2,
+  Star,
   Store,
   Ticket,
   X,
@@ -23,11 +25,21 @@ import {
 
 interface EventModalProps {
   event: CleanEvent;
+  isFavorite: boolean;
   t: Translations;
+  onToggleFavorite: (storeName: string) => void;
+  onShareEvent: (event: CleanEvent) => void;
   onClose: () => void;
 }
 
-export function EventModal({ event, t, onClose }: EventModalProps) {
+export function EventModal({
+  event,
+  isFavorite,
+  t,
+  onToggleFavorite,
+  onShareEvent,
+  onClose,
+}: EventModalProps) {
   const meta = EVENT_KIND_META[event.type];
 
   return (
@@ -63,137 +75,156 @@ export function EventModal({ event, t, onClose }: EventModalProps) {
                 </span>
               )}
             </div>
-            <h2 className="font-display" style={{ margin: 0, fontSize: '1.1rem' }}>
+            <h2 className="font-display" style={{ margin: 0, fontSize: '1.05rem' }}>
               {event.name}
             </h2>
           </div>
-          <button className="btn btn-icon" onClick={onClose} aria-label="Cerrar detalle">
-            <X size={16} />
-          </button>
+
+          <div style={{ display: 'flex', gap: 6, flexShrink: 0 }}>
+            <button
+              className={`btn btn-sm ${isFavorite ? 'btn-gold' : ''}`}
+              onClick={() => onToggleFavorite(event.store)}
+              title={isFavorite ? t.favoritedBtn : t.favoriteBtn}
+            >
+              <Star size={14} fill={isFavorite ? 'currentColor' : 'none'} />
+              {isFavorite ? t.favoritedBtn : t.favoriteBtn}
+            </button>
+            <button className="btn btn-icon" onClick={onClose} aria-label="Cerrar detalle">
+              <X size={16} />
+            </button>
+          </div>
         </div>
 
-        <div className="detail-grid">
-          <div className="detail-tile">
-            <div className="detail-tile-label">
-              <Calendar size={11} style={{ verticalAlign: '-1px' }} /> {t.detailDate}
-            </div>
-            <div className="detail-tile-value">{formatLongDate(event.date, t.localeCode)}</div>
-          </div>
-
-          <div className="detail-tile">
-            <div className="detail-tile-label">
-              <Clock size={11} style={{ verticalAlign: '-1px' }} /> {t.detailTime}
-            </div>
-            <div className="detail-tile-value mono">
-              {event.time} {t.detailLocalTimeSuffix}
-            </div>
-          </div>
-
-          <div className="detail-tile">
-            <div className="detail-tile-label">
-              <Store size={11} style={{ verticalAlign: '-1px' }} /> {t.detailStore}
-            </div>
-            <div className="detail-tile-value">
-              [{event.storeCode}] {event.store}
-            </div>
-            <div style={{ fontSize: '0.76rem', color: 'var(--text-muted)', marginTop: 2 }}>
-              {event.city}
-              {event.distanceKm !== null ? ` · ${event.distanceKm} ${t.detailKmFromBcn}` : ''}
-            </div>
-          </div>
-
-          <div className="detail-tile">
-            <div className="detail-tile-label">
-              <Ticket size={11} style={{ verticalAlign: '-1px' }} /> {t.detailAdmission}
-            </div>
-            <div className="detail-tile-value">
-              {event.admission ? event.admission : t.detailAskStore}
-            </div>
-            {event.status && (
-              <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginTop: 2 }}>
-                {t.detailStatusPrefix} {event.status}
+        <div className="modal-body">
+          <div className="detail-grid">
+            <div className="detail-tile">
+              <div className="detail-tile-label">
+                <Calendar size={11} style={{ verticalAlign: '-1px' }} /> {t.detailDate}
               </div>
+              <div className="detail-tile-value">{formatLongDate(event.date, t.localeCode)}</div>
+            </div>
+
+            <div className="detail-tile">
+              <div className="detail-tile-label">
+                <Clock size={11} style={{ verticalAlign: '-1px' }} /> {t.detailTime}
+              </div>
+              <div className="detail-tile-value mono">
+                {event.time} {t.detailLocalTimeSuffix}
+              </div>
+            </div>
+
+            <div className="detail-tile">
+              <div className="detail-tile-label">
+                <Store size={11} style={{ verticalAlign: '-1px' }} /> {t.detailStore}
+              </div>
+              <div className="detail-tile-value">
+                {event.storeCode} · {event.store}
+              </div>
+              <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginTop: 2 }}>
+                {event.city}
+                {event.distanceKm !== null ? ` · ${event.distanceKm} ${t.detailKmFromBcn}` : ''}
+              </div>
+            </div>
+
+            <div className="detail-tile">
+              <div className="detail-tile-label">
+                <Ticket size={11} style={{ verticalAlign: '-1px' }} /> {t.detailAdmission}
+              </div>
+              <div className="detail-tile-value">
+                {event.admission ? event.admission : t.detailAskStore}
+              </div>
+              {event.status && (
+                <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)', marginTop: 2 }}>
+                  {t.detailStatusPrefix} {event.status}
+                </div>
+              )}
+            </div>
+          </div>
+
+          {event.address && (
+            <div className="detail-tile" style={{ marginBottom: 12 }}>
+              <div className="detail-tile-label">
+                <MapPin size={11} style={{ verticalAlign: '-1px' }} /> {t.detailAddress}
+              </div>
+              <div style={{ fontSize: '0.83rem', lineHeight: 1.45 }}>{event.address}</div>
+            </div>
+          )}
+
+          {event.details && (
+            <div className="detail-tile" style={{ marginBottom: 14 }}>
+              <div className="detail-tile-label">{t.detailStoreInfo}</div>
+              <div
+                style={{
+                  fontSize: '0.81rem',
+                  color: 'var(--text-muted)',
+                  whiteSpace: 'pre-wrap',
+                  lineHeight: 1.5,
+                  maxHeight: 150,
+                  overflowY: 'auto',
+                }}
+              >
+                {event.details}
+              </div>
+            </div>
+          )}
+
+          <div className="action-grid">
+            <a className="btn btn-sm btn-primary" href={event.mapsUrl} target="_blank" rel="noreferrer">
+              <MapPin size={14} /> {t.openMaps} <ExternalLink size={11} />
+            </a>
+
+            <a
+              className="btn btn-sm btn-gold"
+              href={buildGoogleCalendarUrl(event)}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <CalendarPlus size={14} /> {t.googleCalendar}
+            </a>
+
+            <button
+              className="btn btn-sm"
+              onClick={() =>
+                downloadIcs(generateEventsIcs([event], event.name), `${event.date}-${event.storeCode}.ics`)
+              }
+            >
+              <Download size={14} /> .ics
+            </button>
+
+            <button className="btn btn-sm" onClick={() => onShareEvent(event)}>
+              <Share2 size={14} /> {t.shareEventBtn}
+            </button>
+
+            {event.registrationUrl && (
+              <a className="btn btn-sm" href={event.registrationUrl} target="_blank" rel="noreferrer">
+                {t.registerLink} <ExternalLink size={11} />
+              </a>
+            )}
+
+            {event.websiteUrl && (
+              <a className="btn btn-sm" href={event.websiteUrl} target="_blank" rel="noreferrer">
+                {t.storeWeb} <ExternalLink size={11} />
+              </a>
+            )}
+
+            {event.whatsappUrl && (
+              <a className="btn btn-sm" href={event.whatsappUrl} target="_blank" rel="noreferrer">
+                <MessageCircle size={13} /> {t.whatsappGroup}
+              </a>
+            )}
+
+            {event.instagramUrl && (
+              <a className="btn btn-sm" href={event.instagramUrl} target="_blank" rel="noreferrer">
+                <Instagram size={13} /> {t.instagramLink}
+              </a>
+            )}
+
+            {event.pokemonUrl && (
+              <a className="btn btn-sm" href={event.pokemonUrl} target="_blank" rel="noreferrer">
+                {t.officialLink} <ExternalLink size={11} />
+              </a>
             )}
           </div>
-        </div>
-
-        {event.address && (
-          <div className="detail-tile" style={{ marginBottom: 14 }}>
-            <div className="detail-tile-label">
-              <MapPin size={11} style={{ verticalAlign: '-1px' }} /> {t.detailAddress}
-            </div>
-            <div style={{ fontSize: '0.84rem', lineHeight: 1.45 }}>{event.address}</div>
-          </div>
-        )}
-
-        {event.details && (
-          <div className="detail-tile" style={{ marginBottom: 16 }}>
-            <div className="detail-tile-label">{t.detailStoreInfo}</div>
-            <div
-              style={{
-                fontSize: '0.82rem',
-                color: 'var(--text-muted)',
-                whiteSpace: 'pre-wrap',
-                lineHeight: 1.5,
-                maxHeight: 160,
-                overflowY: 'auto',
-              }}
-            >
-              {event.details}
-            </div>
-          </div>
-        )}
-
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-          <a className="btn btn-sm btn-primary" href={event.mapsUrl} target="_blank" rel="noreferrer">
-            <MapPin size={14} /> {t.openMaps} <ExternalLink size={12} />
-          </a>
-
-          <a
-            className="btn btn-sm btn-gold"
-            href={buildGoogleCalendarUrl(event)}
-            target="_blank"
-            rel="noreferrer"
-          >
-            <CalendarPlus size={14} /> {t.googleCalendar}
-          </a>
-
-          <button
-            className="btn btn-sm"
-            onClick={() => downloadIcs(generateEventsIcs([event], event.name), `${event.date}-${event.storeCode}.ics`)}
-          >
-            <Download size={14} /> .ics
-          </button>
-
-          {event.registrationUrl && (
-            <a className="btn btn-sm" href={event.registrationUrl} target="_blank" rel="noreferrer">
-              {t.registerLink} <ExternalLink size={12} />
-            </a>
-          )}
-
-          {event.websiteUrl && (
-            <a className="btn btn-sm" href={event.websiteUrl} target="_blank" rel="noreferrer">
-              {t.storeWeb} <ExternalLink size={12} />
-            </a>
-          )}
-
-          {event.whatsappUrl && (
-            <a className="btn btn-sm" href={event.whatsappUrl} target="_blank" rel="noreferrer">
-              <MessageCircle size={13} /> {t.whatsappGroup}
-            </a>
-          )}
-
-          {event.instagramUrl && (
-            <a className="btn btn-sm" href={event.instagramUrl} target="_blank" rel="noreferrer">
-              <Instagram size={13} /> {t.instagramLink}
-            </a>
-          )}
-
-          {event.pokemonUrl && (
-            <a className="btn btn-sm" href={event.pokemonUrl} target="_blank" rel="noreferrer">
-              {t.officialLink} <ExternalLink size={12} />
-            </a>
-          )}
         </div>
       </div>
     </div>

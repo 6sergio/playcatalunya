@@ -13,6 +13,8 @@ interface MonthlyGridProps {
   monthIndex: number;
   todayIso: string;
   events: CleanEvent[];
+  hidePast: boolean;
+  favoriteStores: Set<string>;
   t: Translations;
   onChangeMonth: (year: number, monthIndex: number) => void;
   onJumpToday: () => void;
@@ -27,6 +29,8 @@ export function MonthlyGrid({
   monthIndex,
   todayIso,
   events,
+  hidePast,
+  favoriteStores,
   t,
   onChangeMonth,
   onJumpToday,
@@ -50,11 +54,11 @@ export function MonthlyGrid({
   return (
     <div className="calendar-panel">
       <div className="calendar-head">
-        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
           <button className="btn btn-icon" onClick={() => shiftMonth(-1)} aria-label={t.prevMonthAria}>
             <ChevronLeft size={16} />
           </button>
-          <h2 className="font-display" style={{ margin: 0, fontSize: '1.12rem', minWidth: 220, textAlign: 'center' }}>
+          <h2 className="font-display" style={{ margin: 0, fontSize: '1.05rem', minWidth: 185, textAlign: 'center' }}>
             {formatMonthTitle(year, monthIndex, t.localeCode)}
           </h2>
           <button className="btn btn-icon" onClick={() => shiftMonth(1)} aria-label={t.nextMonthAria}>
@@ -65,7 +69,7 @@ export function MonthlyGrid({
           </button>
         </div>
 
-        <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', fontSize: '0.76rem', color: 'var(--text-muted)' }}>
+        <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', fontSize: '0.75rem', color: 'var(--text-muted)' }}>
           <span>🏆 {t.kindPillShort.Cup}</span>
           <span>⚡ {t.kindPlural.Challenge}</span>
           <span>🎁 {t.kindPlural.Prerelease}</span>
@@ -73,61 +77,69 @@ export function MonthlyGrid({
         </div>
       </div>
 
-      <div className="calendar-grid">
-        {t.weekdaysShort.map((day) => (
-          <div key={day} className="calendar-weekday">
-            {day}
-          </div>
-        ))}
+      <div className="calendar-scroll-wrap">
+        <div className="calendar-grid">
+          {t.weekdaysShort.map((day) => (
+            <div key={day} className="calendar-weekday">
+              {day}
+            </div>
+          ))}
 
-        {cells.map((cell) => {
-          const dayEvents = byDate.get(cell.iso) ?? [];
-          const visible = dayEvents.slice(0, MAX_PILLS_PER_CELL);
-          const overflowCount = dayEvents.length - visible.length;
-          const isToday = cell.iso === todayIso;
+          {cells.map((cell) => {
+            const isPast = cell.iso < todayIso;
+            const isToday = cell.iso === todayIso;
+            const rawDayEvents = byDate.get(cell.iso) ?? [];
+            const dayEvents = hidePast && isPast ? [] : rawDayEvents;
+            const visible = dayEvents.slice(0, MAX_PILLS_PER_CELL);
+            const overflowCount = dayEvents.length - visible.length;
 
-          return (
-            <div
-              key={cell.iso}
-              className={`calendar-cell ${cell.inCurrentMonth ? '' : 'outside'} ${isToday ? 'today' : ''}`}
-            >
-              <div className="cell-day">
-                <span>{cell.day}</span>
-                {dayEvents.length > 0 && (
-                  <span style={{ fontSize: '0.67rem', color: 'var(--text-dim)' }}>{dayEvents.length}</span>
+            return (
+              <div
+                key={cell.iso}
+                className={`calendar-cell ${cell.inCurrentMonth ? '' : 'outside'} ${isPast && cell.inCurrentMonth ? 'past' : ''} ${isToday ? 'today' : ''}`}
+              >
+                <div className="cell-day">
+                  <span>{cell.day}</span>
+                  {isToday ? (
+                    <span className="today-badge">{t.todayBadge}</span>
+                  ) : dayEvents.length > 0 ? (
+                    <span style={{ fontSize: '0.67rem', color: 'var(--text-dim)' }}>{dayEvents.length}</span>
+                  ) : null}
+                </div>
+
+                {visible.map((ev) => {
+                  const meta = EVENT_KIND_META[ev.type];
+                  const isFav = favoriteStores.has(ev.store);
+                  return (
+                    <button
+                      key={ev.id}
+                      className={`event-pill kind-${ev.type}`}
+                      title={`${ev.time} · ${t.kindLabel[ev.type]} · ${ev.store} (${ev.city})`}
+                      onClick={() => onSelectEvent(ev)}
+                    >
+                      <span className="mono" style={{ fontSize: '0.66rem', opacity: 0.9 }}>
+                        {ev.time}
+                      </span>
+                      <span style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>
+                        {isFav ? '★' : ''}
+                        {ev.storeCode} {meta.emoji} {t.kindPillShort[ev.type]}
+                      </span>
+                    </button>
+                  );
+                })}
+
+                {overflowCount > 0 && (
+                  <button
+                    className="more-btn"
+                    onClick={() => onSelectDayOverflow(cell.iso, dayEvents)}
+                  >
+                    {t.moreEvents(overflowCount)}
+                  </button>
                 )}
               </div>
-
-              {visible.map((ev) => {
-                const meta = EVENT_KIND_META[ev.type];
-                return (
-                  <button
-                    key={ev.id}
-                    className={`event-pill kind-${ev.type}`}
-                    title={`${ev.time} · ${t.kindLabel[ev.type]} · ${ev.store} (${ev.city}, ${t.provinceLabel[ev.province]})`}
-                    onClick={() => onSelectEvent(ev)}
-                  >
-                    <span className="mono" style={{ fontSize: '0.66rem', opacity: 0.9 }}>
-                      {ev.time}
-                    </span>
-                    <span style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                      [{ev.storeCode}] {meta.emoji} {t.kindPillShort[ev.type]}
-                    </span>
-                  </button>
-                );
-              })}
-
-              {overflowCount > 0 && (
-                <button
-                  className="more-btn"
-                  onClick={() => onSelectDayOverflow(cell.iso, dayEvents)}
-                >
-                  {t.moreEvents(overflowCount)}
-                </button>
-              )}
-            </div>
-          );
-        })}
+            );
+          })}
+        </div>
       </div>
     </div>
   );
