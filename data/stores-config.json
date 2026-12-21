@@ -1,0 +1,92 @@
+{
+  "aliases": {
+    "EQUILUX JUEGOS": {
+      "name": "Equilux Juegos",
+      "code": "EQU",
+      "city": "Santa Coloma de Gramenet",
+      "website": "https://equiluxjuegos.com/",
+      "registrationUrl": "https://equiluxjuegos.com/"
+    },
+    "INGENIO BCN GAMES": {
+      "name": "inGenio BCN Games",
+      "code": "ING",
+      "city": "Barcelona",
+      "website": "https://www.ingeniobcn.com/",
+      "registrationUrl": "https://www.ingeniobcn.com/"
+    },
+    "UNIVERSE TCG": {
+      "name": "Universe TCG",
+      "code": "UNI",
+      "city": "Mollet del Vallès",
+      "website": "https://universetcg.com/",
+      "registrationUrl": "https://universetcg.com/"
+    },
+    "UNIVERSE TCG - BARBERÀ": {
+      "name": "Universe TCG Barberà",
+      "code": "UNB",
+      "city": "Barberà del Vallès",
+      "website": "https://universetcg.com/",
+      "registrationUrl": "https://universetcg.com/"
+    },
+    "UNIVERSE TCG - BARBERA": {
+      "name": "Universe TCG Barberà",
+      "code": "UNB",
+      "city": "Barberà del Vallès",
+      "website": "https://universetcg.com/",
+      "registrationUrl": "https://universetcg.com/"
+    },
+    "UNIVERSE TCG - BARBERÀ DEL VALLÈS": {
+      "name": "Universe TCG Barberà",
+      "code": "UNB",
+      "city": "Barberà del Vallès",
+      "website": "https://universetcg.com/",
+      "registrationUrl": "https://universetcg.com/"
+    },
+    "UNIVERSE TCG - BARBERA DEL VALLES": {
+      "name": "Universe TCG Barberà",
+      "code": "UNB",
+      "city": "Barberà del Vallès",
+      "website": "https://universetcg.com/",
+      "registrationUrl": "https://universetcg.com/"
+    },
+    "EL ENCUENTRO": { "name": "El Encuentro", "code": "ENC", "city": "Sant Joan Despí" },
+    "DECKTCG": { "name": "DeckTCG", "code": "DCK", "city": "Sant Boi de Llobregat" },
+    "LORCANOS": { "name": "Lorcanos", "code": "LOR", "city": "Badalona" },
+    "DOKI DOKI DAUS": { "name": "Doki Doki Daus", "code": "DDD", "city": "Mataró" },
+    "HAMELIN GAMES": { "name": "Hamelin Games", "code": "HAM", "city": "Mataró" },
+    "ORIGEN JUEGOS": { "name": "Origen Juegos", "code": "ORI", "city": "Terrassa" },
+    "TCG LEGACY": { "name": "TCG Legacy", "code": "LEG", "city": "Pallejà" },
+    "NIKOCHAN ARENA": { "name": "Nikochan Arena", "code": "NIK", "city": "Terrassa" },
+    "MONSTER CARDS": { "name": "Monster Cards", "code": "MON", "city": "Barcelona" },
+    "HOMOLUDICUS GRANOLLERS": { "name": "Homoludicus Granollers", "code": "HOM", "city": "Granollers" },
+    "INFINITI WORLD": { "name": "Infiniti World", "code": "INF", "city": "Badalona" },
+    "GAMERIA": { "name": "Gameria", "code": "GAM", "city": "Barcelona" },
+    "OCIO CENTRAL": { "name": "Ocio Central", "code": "OCI", "city": "Sant Cugat del Vallès" },
+    "EL CAU LÚDIC": { "name": "El Cau Lúdic", "code": "CAU", "city": "Palau-solità i Plegamans" },
+    "VA DE JOCS": { "name": "Va de Jocs", "code": "VDJ", "city": "Mataró" },
+    "LALUNA PREMIA": { "name": "LaLuna Premià", "code": "LAL", "city": "Premià de Mar" },
+    "LALUNA PREMIÀ": { "name": "LaLuna Premià", "code": "LAL", "city": "Premià de Mar" },
+    "SHARK GAMES ST.BOI": { "name": "Shark Games Sant Boi", "code": "SHK", "city": "Sant Boi de Llobregat" },
+    "LA ORDEN DEL FRIKI": { "name": "La Orden del Friki", "code": "ODF", "city": "La Llagosta" },
+    "GEEKKAOS": { "name": "GeekKaos", "code": "GKK", "city": "Mataró" },
+    "DECKSDEN": { "name": "DecksDen", "code": "DDN", "city": "Barcelona" },
+    "D20 JOCS": { "name": "D20 Jocs", "code": "D20", "city": "Mataró" },
+    "LA TIENDA SCUM": { "name": "La Tienda Scum", "code": "SCM", "city": "Barcelona" },
+    "LUDOKAI": { "name": "Ludokai", "code": "LUD", "city": "La Garriga" },
+    "INFERNAL FORGE": { "name": "Infernal Forge", "code": "IFG", "city": "Barcelona" },
+    "TOREKA GAMES": { "name": "Toreka Games", "code": "TOR", "city": "Granollers" },
+    "LA MÀQUINA DEL TEMPS": { "name": "La Màquina del Temps", "code": "MAT", "city": "Badalona" },
+    "KABURI": { "name": "Kaburi", "code": "KAB", "city": "Barcelona", "website": "https://www.kaburi.es/" },
+    "MYTHIC, YOUR SHOP": { "name": "Mythic, Your Shop", "code": "MYS", "city": "Calella" },
+    "LLIBRERIA KRITIK": { "name": "Llibreria Kritik", "code": "LLK", "city": "Vic" },
+    "DYSTOPIAN HOBBIES": { "name": "Dystopian Hobbies", "code": "DYH", "city": "Figueres", "province": "Girona" },
+    "TOPDECK STORE": { "name": "Topdeck Store", "code": "TOP", "city": "Blanes", "province": "Girona" },
+    "NAIPS": { "name": "Naips", "code": "NAI", "city": "Palamós", "province": "Girona" },
+    "CALONGE CÒMICS": { "name": "Calonge Còmics", "code": "CAC", "city": "Calonge i Sant Antoni", "province": "Girona" },
+    "SHARKCARDS": { "name": "Sharkcards", "code": "SHC", "city": "Olot", "province": "Girona" },
+    "FREAKSHOW STORE": { "name": "Freakshow Store", "code": "FRE", "city": "Girona", "province": "Girona" },
+    "VANILLA GAMES": { "name": "Vanilla Games", "code": "VAN", "city": "Reus", "province": "Tarragona" },
+    "MONKEYWORLD13": { "name": "Monkeyworld13", "code": "MKW", "city": "Reus", "province": "Tarragona" },
+    "TIERKARDS": { "name": "Tierkards", "code": "TIE", "city": "Deltebre", "province": "Tarragona" }
+  }
+}

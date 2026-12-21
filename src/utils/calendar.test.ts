@@ -1,0 +1,53 @@
+import { describe, expect, it } from 'vitest';
+import type { CleanEvent } from '../types/events';
+import { buildGoogleCalendarUrl, buildMonthGrid, generateEventsIcs } from './calendar';
+
+const sampleEvent: CleanEvent = {
+  id: 'ev-1',
+  tournamentId: '26-12-001234',
+  name: 'League Cup TCG · Equilux Juegos',
+  date: '2027-01-17',
+  time: '10:30',
+  game: 'TCG',
+  games: ['TCG'],
+  type: 'Cup',
+  store: 'Equilux Juegos',
+  storeCode: 'EQU',
+  rawStore: 'EQUILUX JUEGOS',
+  city: 'Santa Coloma de Gramenet',
+  province: 'Barcelona (Prov.)',
+  address: 'Rambla del Fondo, 11, 08922 Santa Coloma de Gramenet',
+  latitude: 41.45,
+  longitude: 2.21,
+  distanceKm: 8.4,
+  admission: '15€',
+  details: 'Suizo Bo3 + Top Cut',
+  pokemonUrl: 'https://events.pokemon.com/',
+  registrationUrl: 'https://equiluxjuegos.com/',
+  websiteUrl: 'https://equiluxjuegos.com/',
+  instagramUrl: null,
+  whatsappUrl: null,
+  mapsUrl: 'https://maps.google.com/?q=Equilux',
+  status: 'sanctioned',
+};
+
+describe('calendar utilities', () => {
+  it('builds a Monday-first calendar grid', () => {
+    const cells = buildMonthGrid(2027, 0);
+    expect(cells.length).toBe(35);
+    expect(cells[0].iso).toBe('2026-12-28');
+  });
+
+  it('generates valid Google Calendar template links and RFC 5545 .ics output', () => {
+    const gcal = buildGoogleCalendarUrl(sampleEvent);
+    expect(gcal).toContain('calendar.google.com/calendar/render');
+    expect(gcal).toContain('20270117T103000%2F20270117T163000');
+
+    const ics = generateEventsIcs([sampleEvent]);
+    expect(ics).toContain('BEGIN:VCALENDAR');
+    expect(ics).toContain('DTSTART;TZID=Europe/Madrid:20270117T103000');
+    expect(ics).toContain('DTEND;TZID=Europe/Madrid:20270117T163000');
+    expect(ics).toContain('SUMMARY:[EQU] Cup · Equilux Juegos');
+    expect(ics).toContain('END:VCALENDAR');
+  });
+});

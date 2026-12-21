@@ -1,0 +1,134 @@
+import { ChevronLeft, ChevronRight } from 'lucide-react';
+import type { Translations } from '../i18n/translations';
+import type { CleanEvent } from '../types/events';
+import {
+  EVENT_KIND_META,
+  buildMonthGrid,
+  formatMonthTitle,
+  sortEventsForDisplay,
+} from '../utils/calendar';
+
+interface MonthlyGridProps {
+  year: number;
+  monthIndex: number;
+  todayIso: string;
+  events: CleanEvent[];
+  t: Translations;
+  onChangeMonth: (year: number, monthIndex: number) => void;
+  onJumpToday: () => void;
+  onSelectEvent: (ev: CleanEvent) => void;
+  onSelectDayOverflow: (isoDate: string, dayEvents: CleanEvent[]) => void;
+}
+
+const MAX_PILLS_PER_CELL = 4;
+
+export function MonthlyGrid({
+  year,
+  monthIndex,
+  todayIso,
+  events,
+  t,
+  onChangeMonth,
+  onJumpToday,
+  onSelectEvent,
+  onSelectDayOverflow,
+}: MonthlyGridProps) {
+  const cells = buildMonthGrid(year, monthIndex);
+
+  const byDate = new Map<string, CleanEvent[]>();
+  for (const ev of sortEventsForDisplay(events)) {
+    const list = byDate.get(ev.date);
+    if (list) list.push(ev);
+    else byDate.set(ev.date, [ev]);
+  }
+
+  const shiftMonth = (delta: number) => {
+    const d = new Date(year, monthIndex + delta, 1, 12, 0, 0, 0);
+    onChangeMonth(d.getFullYear(), d.getMonth());
+  };
+
+  return (
+    <div className="calendar-panel">
+      <div className="calendar-head">
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+          <button className="btn btn-icon" onClick={() => shiftMonth(-1)} aria-label={t.prevMonthAria}>
+            <ChevronLeft size={16} />
+          </button>
+          <h2 className="font-display" style={{ margin: 0, fontSize: '1.12rem', minWidth: 220, textAlign: 'center' }}>
+            {formatMonthTitle(year, monthIndex, t.localeCode)}
+          </h2>
+          <button className="btn btn-icon" onClick={() => shiftMonth(1)} aria-label={t.nextMonthAria}>
+            <ChevronRight size={16} />
+          </button>
+          <button className="btn btn-sm" onClick={onJumpToday}>
+            {t.todayBtn}
+          </button>
+        </div>
+
+        <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', fontSize: '0.76rem', color: 'var(--text-muted)' }}>
+          <span>🏆 {t.kindPillShort.Cup}</span>
+          <span>⚡ {t.kindPlural.Challenge}</span>
+          <span>🎁 {t.kindPlural.Prerelease}</span>
+          <span>🎴 {t.kindPlural.League}</span>
+        </div>
+      </div>
+
+      <div className="calendar-grid">
+        {t.weekdaysShort.map((day) => (
+          <div key={day} className="calendar-weekday">
+            {day}
+          </div>
+        ))}
+
+        {cells.map((cell) => {
+          const dayEvents = byDate.get(cell.iso) ?? [];
+          const visible = dayEvents.slice(0, MAX_PILLS_PER_CELL);
+          const overflowCount = dayEvents.length - visible.length;
+          const isToday = cell.iso === todayIso;
+
+          return (
+            <div
+              key={cell.iso}
+              className={`calendar-cell ${cell.inCurrentMonth ? '' : 'outside'} ${isToday ? 'today' : ''}`}
+            >
+              <div className="cell-day">
+                <span>{cell.day}</span>
+                {dayEvents.length > 0 && (
+                  <span style={{ fontSize: '0.67rem', color: 'var(--text-dim)' }}>{dayEvents.length}</span>
+                )}
+              </div>
+
+              {visible.map((ev) => {
+                const meta = EVENT_KIND_META[ev.type];
+                return (
+                  <button
+                    key={ev.id}
+                    className={`event-pill kind-${ev.type}`}
+                    title={`${ev.time} · ${t.kindLabel[ev.type]} · ${ev.store} (${ev.city}, ${t.provinceLabel[ev.province]})`}
+                    onClick={() => onSelectEvent(ev)}
+                  >
+                    <span className="mono" style={{ fontSize: '0.66rem', opacity: 0.9 }}>
+                      {ev.time}
+                    </span>
+                    <span style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>
+                      [{ev.storeCode}] {meta.emoji} {t.kindPillShort[ev.type]}
+                    </span>
+                  </button>
+                );
+              })}
+
+              {overflowCount > 0 && (
+                <button
+                  className="more-btn"
+                  onClick={() => onSelectDayOverflow(cell.iso, dayEvents)}
+                >
+                  {t.moreEvents(overflowCount)}
+                </button>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
