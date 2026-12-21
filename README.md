@@ -2,7 +2,7 @@
 
 Web comunitaria para consultar todos los torneos oficiales **Play! Pokémon** en **Catalunya** (Barcelona ciudad, provincia de Barcelona, Girona, Tarragona y Lleida) con sincronización automática desde la API oficial (`pokedata.ovh/events/apiv2`), selector bilingüe **ES / CAT** y coste **0 €/mes**.
 
-🌐 **Producción:** https://play-catalunya.vercel.app/
+🌐 **Producción:** https://playcatalunya.vercel.app/
 
 ## Características
 - **Cobertura Catalunya (4 provincias):** sincronización automática de Cups, Challenges, Prereleases y Ligas con normalización de tiendas (`data/stores-config.json`), conversión horaria `Europe/Madrid` y extracción de enlaces de WhatsApp/Instagram.
