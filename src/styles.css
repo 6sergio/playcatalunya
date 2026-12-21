@@ -225,8 +225,27 @@ select {
   align-items: stretch;
   gap: 8px;
   overflow-x: auto;
-  padding-bottom: 4px;
+  padding-bottom: 6px;
   margin-bottom: 12px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.25) transparent;
+}
+
+.upcoming-strip::-webkit-scrollbar {
+  height: 6px;
+}
+
+.upcoming-strip::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.upcoming-strip::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 999px;
+}
+
+.upcoming-strip::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.5);
 }
 
 .upcoming-chip {
@@ -824,6 +843,12 @@ select {
   .search-wrap .input {
     width: 100%;
     min-width: 0 !important;
+  }
+  .filter-row {
+    align-items: stretch;
+  }
+  .filter-group {
+    width: 100%;
   }
   .modal-head {
     padding: 14px 16px 12px;

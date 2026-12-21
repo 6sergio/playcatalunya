@@ -37,7 +37,19 @@ export function MonthlyGrid({
   onSelectEvent,
   onSelectDayOverflow,
 }: MonthlyGridProps) {
-  const cells = buildMonthGrid(year, monthIndex);
+  const rawCells = buildMonthGrid(year, monthIndex);
+  // When hidePast is enabled, collapse full weeks where all 7 days are strictly before today
+  const cells = hidePast
+    ? (() => {
+        const kept = [];
+        for (let i = 0; i < rawCells.length; i += 7) {
+          const week = rawCells.slice(i, i + 7);
+          const hasCurrentOrFuture = week.some((c) => c.iso >= todayIso);
+          if (hasCurrentOrFuture) kept.push(...week);
+        }
+        return kept.length > 0 ? kept : rawCells;
+      })()
+    : rawCells;
 
   const byDate = new Map<string, CleanEvent[]>();
   for (const ev of sortEventsForDisplay(events)) {
