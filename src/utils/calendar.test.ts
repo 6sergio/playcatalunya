@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import type { CleanEvent } from '../types/events';
-import { buildGoogleCalendarUrl, buildMonthGrid, generateEventsIcs, isSameUrl } from './calendar';
+import {
+  buildGoogleCalendarUrl,
+  buildMonthGrid,
+  generateEventsIcs,
+  getUpcomingWeekendRange,
+  isSameUrl,
+} from './calendar';
 
 const sampleEvent: CleanEvent = {
   id: 'ev-1',
@@ -53,6 +59,35 @@ describe('calendar utilities', () => {
     expect(ics).toContain('DTEND;TZID=Europe/Madrid:20270117T163000');
     expect(ics).toContain('SUMMARY:[EQU] Cup · Equilux Juegos');
     expect(ics).toContain('END:VCALENDAR');
+  });
+
+  it('emits auto-refresh headers and deterministic DTSTAMP for subscribable feeds', () => {
+    const ics = generateEventsIcs([sampleEvent], 'Play Catalunya Feed', {
+      dtstampIso: '2026-12-22T09:00:00.000Z',
+      refreshHours: 6,
+    });
+    expect(ics).toContain('REFRESH-INTERVAL;VALUE=DURATION:PT6H');
+    expect(ics).toContain('X-PUBLISHED-TTL:PT6H');
+    expect(ics).toContain('DTSTAMP:20261222T090000Z');
+  });
+
+  it('computes upcoming weekend range across weekdays, Saturday, Sunday, and month boundaries', () => {
+    expect(getUpcomingWeekendRange('2026-12-22')).toEqual({
+      startIso: '2026-12-26',
+      endIso: '2026-12-27',
+    });
+    expect(getUpcomingWeekendRange('2026-12-26')).toEqual({
+      startIso: '2026-12-26',
+      endIso: '2026-12-27',
+    });
+    expect(getUpcomingWeekendRange('2026-12-27')).toEqual({
+      startIso: '2026-12-27',
+      endIso: '2026-12-27',
+    });
+    expect(getUpcomingWeekendRange('2026-12-30')).toEqual({
+      startIso: '2027-01-02',
+      endIso: '2027-01-03',
+    });
   });
 
   it('detects equivalent store URLs ignoring protocol, www, and trailing slash', () => {

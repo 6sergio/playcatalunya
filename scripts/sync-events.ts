@@ -16,6 +16,7 @@ import type {
   StoreSummary,
   WeeklyLeagueSlot,
 } from '../src/types/events';
+import { generateEventsIcs } from '../src/utils/calendar';
 
 interface StoreAliasEntry {
   name: string;
@@ -535,6 +536,7 @@ async function main() {
   const outDir = resolve(process.cwd(), 'public', 'data');
   mkdirSync(outDir, { recursive: true });
   const outPath = resolve(outDir, 'events_clean.json');
+  const icsPath = resolve(outDir, 'tcg-competitive.ics');
   const forceWrite = process.argv.includes('--force');
 
   let existingPayload: EventsPayload | null = null;
@@ -546,17 +548,33 @@ async function main() {
     }
   }
 
-  if (!forceWrite && !hasPayloadDataChanged(existingPayload, payload)) {
+  const dataChanged = forceWrite || hasPayloadDataChanged(existingPayload, payload);
+  const icsMissing = !existsSync(icsPath);
+
+  if (!dataChanged && !icsMissing) {
     console.log(
       `No changes detected in Catalunya events (${payload.stats.totalEvents} events across ${payload.stats.storesCount} stores). Skipping write to avoid unnecessary commits/deploys.`,
     );
     return;
   }
 
-  writeFileSync(outPath, JSON.stringify(payload), 'utf8');
+  if (dataChanged) {
+    writeFileSync(outPath, JSON.stringify(payload), 'utf8');
+  }
+
+  const competitiveTcg = events.filter((ev) => ev.type !== 'League' && ev.games.includes('TCG'));
+  const feedIcs = generateEventsIcs(
+    competitiveTcg,
+    'Play Catalunya · Torneos TCG (Cups & Challenges)',
+    {
+      dtstampIso: dataChanged ? payload.updatedAt : (existingPayload?.updatedAt ?? payload.updatedAt),
+      refreshHours: 6,
+    },
+  );
+  writeFileSync(icsPath, feedIcs, 'utf8');
 
   console.log(
-    `Done! Saved ${payload.stats.totalEvents} Catalunya events (${payload.stats.cups} Cups, ${payload.stats.challenges} Challenges, ${payload.stats.prereleases} Prereleases, ${payload.stats.leagues} Leagues) across ${payload.stats.storesCount} stores.`,
+    `Done! Saved ${payload.stats.totalEvents} Catalunya events (${payload.stats.cups} Cups, ${payload.stats.challenges} Challenges, ${payload.stats.prereleases} Prereleases, ${payload.stats.leagues} Leagues) across ${payload.stats.storesCount} stores + subscribable ICS (${competitiveTcg.length} competitive TCG events).`,
   );
   console.log('By province:', byProvince);
 }

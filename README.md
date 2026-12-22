@@ -14,9 +14,9 @@ Web comunitaria para consultar todos los torneos oficiales **Play! Pokémon** en
 ## Características principales
 
 - **Cobertura en toda Catalunya (4 provincias):** sincronización automática de League Cups, League Challenges, Prereleases y Ligas con normalización de tiendas (`data/stores-config.json`), conversión horaria a `Europe/Madrid` y extracción de enlaces de comunidad (web, preinscripción, WhatsApp e Instagram).
-- **Filtros rápidos y favoritos:** filtro por juego (`TCG`, `VG`, `GO`), tipo de evento, provincia, tienda, búsqueda instantánea, tiendas favoritas persistentes (`localStorage`) y URLs compartibles (`?province=`, `?store=`, `?event=`, `?lang=`).
-- **Calendario mensual + Agenda móvil + Modales rápidos:** vista de calendario con semanas pasadas colapsadas, agenda optimizada para móvil, directorio de tiendas y cuadrante de ligas semanales L–D.
-- **Exportación a calendarios:** enlace directo a **Google Calendar** y exportación **`.ics` (RFC 5545)** con `VTIMEZONE` (`Europe/Madrid`).
+- **Filtros rápidos y favoritos:** filtro por juego (`TCG`, `VG`, `GO`), tipo de evento, provincia, tienda, botón de 1 clic **«Este finde»**, búsqueda instantánea, tiendas favoritas persistentes (`localStorage`) y URLs compartibles (`?province=`, `?store=`, `?weekend=1`, `?event=`, `?lang=`).
+- **Calendario mensual + Agenda móvil + Modales rápidos:** vista de calendario con semanas pasadas colapsadas, agenda optimizada para móvil, directorio de **41 tiendas con enlaces verificados**, cuadrante de ligas semanales L–D y formulario para sugerir o corregir tiendas.
+- **Suscripción automática (`webcal://`) y exportación:** feed vivo `public/data/tcg-competitive.ics` (actualizado cada 6 horas) para suscribirse en 1 clic desde **Google Calendar**, **Apple Calendar** y **Outlook**, además de exportación puntual `.ics` (RFC 5545 con `VTIMEZONE` `Europe/Madrid`).
 - **Bilingüe ES / CAT + PWA:** cambio de idioma y tema claro/oscuro persistente, listo para instalar en pantalla de inicio en móvil.
 - **Arquitectura 0 €/mes:**
   - **GitHub Actions** (`.github/workflows/sync-events.yml`) ejecuta `npm run sync` cada 6 horas.

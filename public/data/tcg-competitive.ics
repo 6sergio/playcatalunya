@@ -1,0 +1,588 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Play Catalunya//Pokemon Tournament Radar CAT//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Play Catalunya · Torneos TCG (Cups & Challenges)
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+X-LIC-LOCATION:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:18c49787-e205-478b-8f1d-23963fd73a46@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261203T180000
+DTEND;TZID=Europe/Madrid:20261204T000000
+SUMMARY:[ENC] Cup · El Encuentro
+LOCATION:El Encuentro\, CARRER DE LES TORRES\, 44\, 08970 SANT JOAN DESPÍ\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-003333\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-003333/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-003333/
+END:VEVENT
+BEGIN:VEVENT
+UID:31ec50fb-c6e4-4cdb-9855-775a0229e603@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261210T173000
+DTEND;TZID=Europe/Madrid:20261210T213000
+SUMMARY:[LUD] Challenge · Ludokai
+LOCATION:Ludokai\, CTRA. NOVA\, 15\, 08530 LA GARRIGA\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-007088\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-007088/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-007088/
+END:VEVENT
+BEGIN:VEVENT
+UID:58d195c7-4aa5-429e-8790-ae8e9de6a7a0@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261210T180000
+DTEND;TZID=Europe/Madrid:20261210T220000
+SUMMARY:[ENC] Challenge · El Encuentro
+LOCATION:El Encuentro\, CARRER DE LES TORRES\, 44\, 08970 SANT JOAN DESPÍ\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-003334\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-003334/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-003334/
+END:VEVENT
+BEGIN:VEVENT
+UID:df81af93-bd02-49b4-ac5f-3a3cc77047f9@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261212T160000
+DTEND;TZID=Europe/Madrid:20261212T200000
+SUMMARY:[ING] Challenge · inGenio BCN Games
+LOCATION:inGenio BCN Games\, 16 PG. DE ST. JOAN\, BARCELONA\, CT 08010\, ES
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona ciudad\nID: 26-12-008758\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-008758/\nRegistro: https://www.ingeniobcn.com/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-008758/
+END:VEVENT
+BEGIN:VEVENT
+UID:7140e758-8485-4201-b321-b732dfa4ec16@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261212T163000
+DTEND;TZID=Europe/Madrid:20261212T203000
+SUMMARY:[GAM] Challenge · Gameria
+LOCATION:Gameria\, CARRER D'AUSIÀS MARC\, 52\, EIXAMPLE\, 08010 BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona ciudad\nID: 26-12-015369\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-015369/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-015369/
+END:VEVENT
+BEGIN:VEVENT
+UID:d5d5854e-8a6b-4655-a942-ebeb674f8bd6@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261212T173000
+DTEND;TZID=Europe/Madrid:20261212T213000
+SUMMARY:[HOM] Challenge · Homoludicus Granollers
+LOCATION:Homoludicus Granollers\, 73 CARRER DE SANT JAUME\, GRANOLLERS\, CT 08401\, ES
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-006944\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-006944/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-006944/
+END:VEVENT
+BEGIN:VEVENT
+UID:2271be04-7a73-4258-8eef-cbecdb8c370f@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261213T100000
+DTEND;TZID=Europe/Madrid:20261213T160000
+SUMMARY:[LLK] Cup · Llibreria Kritik
+LOCATION:Llibreria Kritik\, 5 CARRER DE CARDONA\, VIC\, CT 08500\, ES
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-008235\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-008235/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-008235/
+END:VEVENT
+BEGIN:VEVENT
+UID:47ad9c38-61f1-4a41-a328-a1c8e1d18cdc@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261213T170000
+DTEND;TZID=Europe/Madrid:20261213T210000
+SUMMARY:[LLK] Challenge · Llibreria Kritik
+LOCATION:Llibreria Kritik\, 5 CARRER DE CARDONA\, VIC\, CT 08500\, ES
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-008240\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-008240/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-008240/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb5da692-df29-469f-b52b-0aa50ebdcbbb@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261213T170000
+DTEND;TZID=Europe/Madrid:20261213T210000
+SUMMARY:[ORI] Challenge · Origen Juegos
+LOCATION:Origen Juegos\, CARRER AMPLE\, 65\, 08225 TERRASSA\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-015423\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-015423/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-015423/
+END:VEVENT
+BEGIN:VEVENT
+UID:a30fb93b-1763-4d4b-bb7e-c94a5b5ac3e4@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261215T173000
+DTEND;TZID=Europe/Madrid:20261215T213000
+SUMMARY:[NIK] Challenge · Nikochan Arena
+LOCATION:Nikochan Arena\, PLAÇA DEL TRIOMF\, 32\, 08225 TERRASSA\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-007348\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-007348/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-007348/
+END:VEVENT
+BEGIN:VEVENT
+UID:54adc699-b50c-4e70-9294-df7297220030@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261216T173000
+DTEND;TZID=Europe/Madrid:20261216T213000
+SUMMARY:[VAN] Challenge · Vanilla Games
+LOCATION:Vanilla Games\, CARRER DE ROGER DE BELFORT\, 39\, LOCAL 01\, 43202 REUS\, TARRAGONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Tarragona\nID: 26-12-009670\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-009670/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-009670/
+END:VEVENT
+BEGIN:VEVENT
+UID:ccb7ff33-d954-433a-8595-5cc8f45fd0f7@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261217T170000
+DTEND;TZID=Europe/Madrid:20261217T210000
+SUMMARY:[MON] Challenge · Monster Cards
+LOCATION:Monster Cards\, CARRER DE JOAN GÜELL\, 149\, LES CORTS\, 08028 BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona ciudad\nID: 26-12-007247\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-007247/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-007247/
+END:VEVENT
+BEGIN:VEVENT
+UID:dba7d68d-d515-42d6-8709-ea5c4276c280@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261217T180000
+DTEND;TZID=Europe/Madrid:20261217T220000
+SUMMARY:[VDJ] Challenge · Va de Jocs
+LOCATION:Va de Jocs\, RONDA FREDERIC MISTRAL\, 26\, 08304 MATARÓ\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-006951\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-006951/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-006951/
+END:VEVENT
+BEGIN:VEVENT
+UID:503f09f2-cffa-4ca8-b06e-e18759f3c7c4@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261219T100000
+DTEND;TZID=Europe/Madrid:20261219T140000
+SUMMARY:[DCK] Challenge · DeckTCG
+LOCATION:DeckTCG\, CARRER MALLORCA\, 31\, LOCAL\, 08830 SANT BOI DE LLOBREGAT\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-003924\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-003924/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-003924/
+END:VEVENT
+BEGIN:VEVENT
+UID:be74e5b3-909c-4c6b-be78-b98e45a7e100@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261219T100000
+DTEND;TZID=Europe/Madrid:20261219T160000
+SUMMARY:[LAL] Cup · LaLuna Premià
+LOCATION:LaLuna Premià\, CARRER DE MOSSÈN JACINT VERDAGUER\, 60\, 08330 PREMIÀ DE MAR\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-020645\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-020645/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-020645/
+END:VEVENT
+BEGIN:VEVENT
+UID:8d190d9f-3176-49ff-98f9-4c17f8e16ad9@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261219T103000
+DTEND;TZID=Europe/Madrid:20261219T143000
+SUMMARY:[MAT] Challenge · La Màquina del Temps
+LOCATION:La Màquina del Temps\, 15 CARRER DE LA MERCÈ\, BADALONA\, CT 08911\, ES
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-002483\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-002483/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-002483/
+END:VEVENT
+BEGIN:VEVENT
+UID:7547e8a4-dfd4-4037-91c5-2f443625aa5b@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261219T160000
+DTEND;TZID=Europe/Madrid:20261219T200000
+SUMMARY:[SCM] Challenge · La Tienda Scum
+LOCATION:La Tienda Scum\, 246 C/ DEL TREBALL\, BARCELONA\, CT 08020\, ES
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona ciudad\nID: 26-12-004093\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-004093/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-004093/
+END:VEVENT
+BEGIN:VEVENT
+UID:1ce82af8-20a5-449f-acd5-5901a44b4a7b@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261220T100000
+DTEND;TZID=Europe/Madrid:20261220T160000
+SUMMARY:[FRE] Cup · Freakshow Store
+LOCATION:Freakshow Store\, CARRER DE LA SÈQUIA\, 21\, 17001 GIRONA\, SPAIN
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Girona\nID: 26-12-016272\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016272/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016272/
+END:VEVENT
+BEGIN:VEVENT
+UID:93350bf6-96f5-4c45-b515-ad207eb3e0f9@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261220T103000
+DTEND;TZID=Europe/Madrid:20261220T143000
+SUMMARY:[MYS] Challenge · Mythic\, Your Shop
+LOCATION:Mythic\, Your Shop\, CARRER DE LA BRUGUERA\, 129\, 08370 CALELLA\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-006641\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-006641/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-006641/
+END:VEVENT
+BEGIN:VEVENT
+UID:246eae52-a281-4055-b686-fa1921054d25@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261220T103000
+DTEND;TZID=Europe/Madrid:20261220T143000
+SUMMARY:[UNB] Challenge · Universe TCG Barberà
+LOCATION:Universe TCG Barberà\, CARRER NAVARRA\, 7\, 08210 BARBERÀ DEL VALLÈS\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-019499\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-019499/\nRegistro: https://universetcg.com/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-019499/
+END:VEVENT
+BEGIN:VEVENT
+UID:18691e4f-e4e6-477c-b3a6-edf2c1e435b8@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261220T104500
+DTEND;TZID=Europe/Madrid:20261220T164500
+SUMMARY:[EQU] Cup · Equilux Juegos
+LOCATION:Equilux Juegos\, 11 RAMBLA DEL FONDO\, SANTA COLOMA DE GRAMENET\, CT 08922\, ES
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-012772\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-012772/\nRegistro: https://equiluxjuegos.com/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-012772/
+END:VEVENT
+BEGIN:VEVENT
+UID:a7cd2c91-432a-4fe8-9371-e88cceed1bb6@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261220T163000
+DTEND;TZID=Europe/Madrid:20261220T203000
+SUMMARY:[FRE] Challenge · Freakshow Store
+LOCATION:Freakshow Store\, CARRER DE LA SÈQUIA\, 21\, 17001 GIRONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Girona\nID: 26-12-016290\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016290/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016290/
+END:VEVENT
+BEGIN:VEVENT
+UID:bf4216f8-341e-473e-b1c0-c98cee344272@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261220T170000
+DTEND;TZID=Europe/Madrid:20261220T210000
+SUMMARY:[EQU] Challenge · Equilux Juegos
+LOCATION:Equilux Juegos\, 11 RAMBLA DEL FONDO\, SANTA COLOMA DE GRAMENET\, CT 08922\, ES
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-012802\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-012802/\nRegistro: https://equiluxjuegos.com/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-012802/
+END:VEVENT
+BEGIN:VEVENT
+UID:e02691fd-be79-4fc3-b7dc-bc48404b9293@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261221T170000
+DTEND;TZID=Europe/Madrid:20261221T210000
+SUMMARY:[NAI] Challenge · Naips
+LOCATION:Naips\, PLAÇA DELS COMTES DE PALAMÓS\, 6\, 17230 PALAMÓS\, GIRONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Girona\nID: 26-12-012583\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-012583/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-012583/
+END:VEVENT
+BEGIN:VEVENT
+UID:617fa7a9-73ff-429b-8fca-729ed0605035@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261222T170000
+DTEND;TZID=Europe/Madrid:20261222T210000
+SUMMARY:[TOP] Challenge · Topdeck Store
+LOCATION:Topdeck Store\, RAMBLA DE JOAQUIM RUYRA\, 103\, 17300 BLANES\, GIRONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Girona\nID: 26-12-016855\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016855/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016855/
+END:VEVENT
+BEGIN:VEVENT
+UID:fec79168-3db8-4147-9951-be40be2067e0@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261222T173000
+DTEND;TZID=Europe/Madrid:20261222T213000
+SUMMARY:[UNI] Challenge · Universe TCG
+LOCATION:Universe TCG\, CARRER DE GAIETÀ VENTALLÓ\, 34\, LOCAL 3\, 08100 MOLLET DEL VALLÈS\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-019569\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-019569/\nRegistro: https://universetcg.com/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-019569/
+END:VEVENT
+BEGIN:VEVENT
+UID:19047932-8f1d-48da-b5cb-aaa0558b392c@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261222T183000
+DTEND;TZID=Europe/Madrid:20261222T223000
+SUMMARY:[MKW] Challenge · Monkeyworld13
+LOCATION:Monkeyworld13\, PASSEIG DE MISERICÒRDIA\, 9\, 43205 REUS\, TARRAGONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Tarragona\nID: 26-12-018770\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-018770/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-018770/
+END:VEVENT
+BEGIN:VEVENT
+UID:e9df64f1-3424-48ea-8c11-63e4ab447b15@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261227T100000
+DTEND;TZID=Europe/Madrid:20261227T160000
+SUMMARY:[DYH] Cup · Dystopian Hobbies
+LOCATION:Dystopian Hobbies\, 122 CARRER NOU\, FIGUERES\, CT 17600\, ES
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Girona\nID: 26-12-022148\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-022148/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-022148/
+END:VEVENT
+BEGIN:VEVENT
+UID:8e1eb25f-2bbf-4c6e-8123-e4d614a499e5@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261227T163000
+DTEND;TZID=Europe/Madrid:20261227T203000
+SUMMARY:[DYH] Challenge · Dystopian Hobbies
+LOCATION:Dystopian Hobbies\, 122 CARRER NOU\, FIGUERES\, CT 17600\, ES
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Girona\nID: 26-12-022185\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-022185/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-022185/
+END:VEVENT
+BEGIN:VEVENT
+UID:9de73b9a-2ece-4103-981b-1699e1a5e156@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261227T173000
+DTEND;TZID=Europe/Madrid:20261227T213000
+SUMMARY:[D20] Challenge · D20 Jocs
+LOCATION:D20 Jocs\, 103 CARRER MIQUEL BIADA\, MATARÓ\, CT 08302\, ES
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-022111\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-022111/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-022111/
+END:VEVENT
+BEGIN:VEVENT
+UID:599a3ad3-e6cc-41b8-9660-ea9c8d9b4aca@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20261229T173000
+DTEND;TZID=Europe/Madrid:20261229T213000
+SUMMARY:[HAM] Challenge · Hamelin Games
+LOCATION:Hamelin Games\, RIERA DE FIGUERA MAJOR\, 43\, 08304 MATARÓ\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 26-12-020204\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-020204/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-020204/
+END:VEVENT
+BEGIN:VEVENT
+UID:6a1ce964-f537-401d-bfb6-12d974599106@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270102T100000
+DTEND;TZID=Europe/Madrid:20270102T160000
+SUMMARY:[DCK] Cup · DeckTCG
+LOCATION:DeckTCG\, CARRER MALLORCA\, 31\, LOCAL\, 08830 SANT BOI DE LLOBREGAT\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-01-001704\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-001704/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-001704/
+END:VEVENT
+BEGIN:VEVENT
+UID:88902e37-5c90-41a8-9d32-ec77b7c7727a@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270102T100000
+DTEND;TZID=Europe/Madrid:20270102T160000
+SUMMARY:[NAI] Cup · Naips
+LOCATION:Naips\, PLAÇA DELS COMTES DE PALAMÓS\, 6\, 17230 PALAMÓS\, GIRONA\, SPAIN
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Girona\nID: 27-01-003527\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003527/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003527/
+END:VEVENT
+BEGIN:VEVENT
+UID:f0cd0478-01b2-4ceb-8830-75b022db9384@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270102T103000
+DTEND;TZID=Europe/Madrid:20270102T163000
+SUMMARY:[ING] Cup · inGenio BCN Games
+LOCATION:inGenio BCN Games\, 16 PG. DE ST. JOAN\, BARCELONA\, CT 08010\, ES
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Barcelona ciudad\nID: 27-01-006410\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-006410/\nRegistro: https://www.ingeniobcn.com/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-006410/
+END:VEVENT
+BEGIN:VEVENT
+UID:b2a0dd45-dcf2-47f3-8570-d5f7ca223ee5@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270110T103000
+DTEND;TZID=Europe/Madrid:20270110T163000
+SUMMARY:[MYS] Cup · Mythic\, Your Shop
+LOCATION:Mythic\, Your Shop\, CARRER DE LA BRUGUERA\, 129\, 08370 CALELLA\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-01-003053\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003053/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003053/
+END:VEVENT
+BEGIN:VEVENT
+UID:ee284803-e857-4964-a30f-baf4bf30f464@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270110T163000
+DTEND;TZID=Europe/Madrid:20270110T203000
+SUMMARY:[MYS] Challenge · Mythic\, Your Shop
+LOCATION:Mythic\, Your Shop\, CARRER DE LA BRUGUERA\, 129\, 08370 CALELLA\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-01-003051\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003051/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003051/
+END:VEVENT
+BEGIN:VEVENT
+UID:5d4a258c-e2e0-4a5a-ab8f-e25affd8f1ce@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270114T180000
+DTEND;TZID=Europe/Madrid:20270114T220000
+SUMMARY:[ENC] Challenge · El Encuentro
+LOCATION:El Encuentro\, CARRER DE LES TORRES\, 44\, 08970 SANT JOAN DESPÍ\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-01-001303\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-001303/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-001303/
+END:VEVENT
+BEGIN:VEVENT
+UID:21ca6724-89fe-49cf-adc9-3270217559bd@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270115T170000
+DTEND;TZID=Europe/Madrid:20270115T210000
+SUMMARY:[MAT] Challenge · La Màquina del Temps
+LOCATION:La Màquina del Temps\, 15 CARRER DE LA MERCÈ\, BADALONA\, CT 08911\, ES
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-01-001948\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-001948/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-001948/
+END:VEVENT
+BEGIN:VEVENT
+UID:e588a6e3-3646-4d90-aa61-e5881e8acbf7@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270115T170000
+DTEND;TZID=Europe/Madrid:20270115T210000
+SUMMARY:[NAI] Challenge · Naips
+LOCATION:Naips\, PLAÇA DELS COMTES DE PALAMÓS\, 6\, 17230 PALAMÓS\, GIRONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Girona\nID: 27-01-003528\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003528/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003528/
+END:VEVENT
+BEGIN:VEVENT
+UID:85fa1349-ba16-4c8e-80cc-5b9fc03690a2@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270116T100000
+DTEND;TZID=Europe/Madrid:20270116T160000
+SUMMARY:[HOM] Cup · Homoludicus Granollers
+LOCATION:Homoludicus Granollers\, 73 CARRER DE SANT JAUME\, GRANOLLERS\, CT 08401\, ES
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-01-003197\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003197/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003197/
+END:VEVENT
+BEGIN:VEVENT
+UID:c3b8c74a-8e12-477f-85ce-aef262a1831d@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270116T100000
+DTEND;TZID=Europe/Madrid:20270116T160000
+SUMMARY:[LEG] Cup · TCG Legacy
+LOCATION:TCG Legacy\, AVINGUDA DE L'ONZE DE SETEMBRE\, 7\, LOCAL 4\, 08780 PALLEJÀ\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-01-006769\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-006769/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-006769/
+END:VEVENT
+BEGIN:VEVENT
+UID:9431f5cd-d557-4b01-b477-c32f65f0d57c@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270116T110000
+DTEND;TZID=Europe/Madrid:20270116T170000
+SUMMARY:[MON] Cup · Monster Cards
+LOCATION:Monster Cards\, CARRER DE JOAN GÜELL\, 149\, LES CORTS\, 08028 BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Barcelona ciudad\nID: 26-12-005453\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-005453/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-005453/
+END:VEVENT
+BEGIN:VEVENT
+UID:d7ae4d27-03d7-4a6a-9f60-8a0fa9506406@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270116T170000
+DTEND;TZID=Europe/Madrid:20270116T210000
+SUMMARY:[LLK] Challenge · Llibreria Kritik
+LOCATION:Llibreria Kritik\, 5 CARRER DE CARDONA\, VIC\, CT 08500\, ES
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-01-006439\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-006439/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-006439/
+END:VEVENT
+BEGIN:VEVENT
+UID:47090e78-bc2c-4ade-baaa-283151f49e1c@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270116T170000
+DTEND;TZID=Europe/Madrid:20270116T230000
+SUMMARY:[MON] Cup · Monster Cards
+LOCATION:Monster Cards\, CARRER DE JOAN GÜELL\, 149\, LES CORTS\, 08028 BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Barcelona ciudad\nID: 27-01-004377\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-004377/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-004377/
+END:VEVENT
+BEGIN:VEVENT
+UID:90361deb-71ee-4a10-8e7d-04055b1e004e@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270116T173000
+DTEND;TZID=Europe/Madrid:20270116T213000
+SUMMARY:[HOM] Challenge · Homoludicus Granollers
+LOCATION:Homoludicus Granollers\, 73 CARRER DE SANT JAUME\, GRANOLLERS\, CT 08401\, ES
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-01-003201\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003201/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003201/
+END:VEVENT
+BEGIN:VEVENT
+UID:f4b61643-f85c-40c8-8715-71a84b2afe67@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270120T173000
+DTEND;TZID=Europe/Madrid:20270120T213000
+SUMMARY:[VAN] Challenge · Vanilla Games
+LOCATION:Vanilla Games\, CARRER DE ROGER DE BELFORT\, 39\, LOCAL 01\, 43202 REUS\, TARRAGONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Tarragona\nID: 27-01-004222\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-004222/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-004222/
+END:VEVENT
+BEGIN:VEVENT
+UID:4c246356-d362-42bb-8640-c1c7ea489dfb@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270123T100000
+DTEND;TZID=Europe/Madrid:20270123T140000
+SUMMARY:[DCK] Challenge · DeckTCG
+LOCATION:DeckTCG\, CARRER MALLORCA\, 31\, LOCAL\, 08830 SANT BOI DE LLOBREGAT\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-01-001689\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-001689/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-001689/
+END:VEVENT
+BEGIN:VEVENT
+UID:e58f47e9-a51d-49b8-b173-364d734897ee@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270206T100000
+DTEND;TZID=Europe/Madrid:20270206T160000
+SUMMARY:[TOP] Cup · Topdeck Store
+LOCATION:Topdeck Store\, RAMBLA DE JOAQUIM RUYRA\, 103\, 17300 BLANES\, GIRONA\, SPAIN
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Girona\nID: 27-02-001950\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-001950/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-001950/
+END:VEVENT
+BEGIN:VEVENT
+UID:1ae49919-8e16-4b9e-baa0-a8a93b02c6d0@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270209T173000
+DTEND;TZID=Europe/Madrid:20270209T213000
+SUMMARY:[VAN] Challenge · Vanilla Games
+LOCATION:Vanilla Games\, CARRER DE ROGER DE BELFORT\, 39\, LOCAL 01\, 43202 REUS\, TARRAGONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Tarragona\nID: 27-02-003480\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-003480/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-003480/
+END:VEVENT
+BEGIN:VEVENT
+UID:90b010f8-51a5-4974-a4fd-d23db42d6f9d@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270211T180000
+DTEND;TZID=Europe/Madrid:20270211T220000
+SUMMARY:[ENC] Challenge · El Encuentro
+LOCATION:El Encuentro\, CARRER DE LES TORRES\, 44\, 08970 SANT JOAN DESPÍ\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-02-001050\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-001050/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-001050/
+END:VEVENT
+BEGIN:VEVENT
+UID:59ec7c9e-6d39-4e19-ae95-8705e899de12@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270213T100000
+DTEND;TZID=Europe/Madrid:20270213T160000
+SUMMARY:[MAT] Cup · La Màquina del Temps
+LOCATION:La Màquina del Temps\, 15 CARRER DE LA MERCÈ\, BADALONA\, CT 08911\, ES
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-02-004542\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-004542/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-004542/
+END:VEVENT
+BEGIN:VEVENT
+UID:34a878c7-3f50-4053-900a-bb06edcac9ea@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270213T170000
+DTEND;TZID=Europe/Madrid:20270213T210000
+SUMMARY:[MAT] Challenge · La Màquina del Temps
+LOCATION:La Màquina del Temps\, 15 CARRER DE LA MERCÈ\, BADALONA\, CT 08911\, ES
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-02-004543\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-004543/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-004543/
+END:VEVENT
+BEGIN:VEVENT
+UID:4f0d9b16-8a44-43a9-8496-76b2a7e9f6be@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270214T103000
+DTEND;TZID=Europe/Madrid:20270214T143000
+SUMMARY:[MYS] Challenge · Mythic\, Your Shop
+LOCATION:Mythic\, Your Shop\, CARRER DE LA BRUGUERA\, 129\, 08370 CALELLA\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-02-002610\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-002610/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-002610/
+END:VEVENT
+BEGIN:VEVENT
+UID:0dc6faa6-ea2f-4ebd-9386-5b0fd6de7b6f@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270220T100000
+DTEND;TZID=Europe/Madrid:20270220T140000
+SUMMARY:[DCK] Challenge · DeckTCG
+LOCATION:DeckTCG\, CARRER MALLORCA\, 31\, LOCAL\, 08830 SANT BOI DE LLOBREGAT\, BARCELONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Barcelona (Prov.)\nID: 27-02-001421\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-001421/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-001421/
+END:VEVENT
+BEGIN:VEVENT
+UID:0e45abce-5d7a-4a02-90b6-bdf7be0ef7cf@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270227T100000
+DTEND;TZID=Europe/Madrid:20270227T160000
+SUMMARY:[SCM] Cup · La Tienda Scum
+LOCATION:La Tienda Scum\, 246 C/ DEL TREBALL\, BARCELONA\, CT 08020\, ES
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Barcelona ciudad\nID: 27-02-001501\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-001501/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-001501/
+END:VEVENT
+BEGIN:VEVENT
+UID:1b4263dd-c2c1-484e-8b0b-18ded4ebd08c@playcatalunya.vercel.app
+DTSTAMP:20261222T090909Z
+DTSTART;TZID=Europe/Madrid:20270227T103500
+DTEND;TZID=Europe/Madrid:20270227T163500
+SUMMARY:[VAN] Cup · Vanilla Games
+LOCATION:Vanilla Games\, CARRER DE ROGER DE BELFORT\, 39\, LOCAL 01\, 43202 REUS\, TARRAGONA\, SPAIN
+DESCRIPTION:Tipo: Cup\nJuego: TCG\nProvincia: Tarragona\nID: 27-02-003479\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-003479/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-003479/
+END:VEVENT
+END:VCALENDAR

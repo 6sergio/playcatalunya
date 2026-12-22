@@ -131,6 +131,23 @@ export function buildGoogleCalendarUrl(ev: CleanEvent): string {
   return `https://calendar.google.com/calendar/render?${params.toString()}`;
 }
 
+export function getUpcomingWeekendRange(todayIso: string): { startIso: string; endIso: string } {
+  const base = parseIsoDate(todayIso);
+  const day = base.getDay(); // 0=Sun, 1=Mon, ..., 6=Sat
+  if (day === 0) {
+    return { startIso: todayIso, endIso: todayIso };
+  }
+  const addDays = (offset: number) => {
+    const d = new Date(base.getFullYear(), base.getMonth(), base.getDate() + offset, 12, 0, 0, 0);
+    return toIsoDate(d);
+  };
+  if (day === 6) {
+    return { startIso: todayIso, endIso: addDays(1) };
+  }
+  const daysToSat = 6 - day;
+  return { startIso: addDays(daysToSat), endIso: addDays(daysToSat + 1) };
+}
+
 export function isSameUrl(a: string | null | undefined, b: string | null | undefined): boolean {
   if (!a || !b) return false;
   const normalize = (u: string) =>
@@ -163,12 +180,18 @@ const EUROPE_MADRID_VTIMEZONE = [
   'END:VTIMEZONE',
 ];
 
+export interface GenerateIcsOptions {
+  dtstampIso?: string;
+  refreshHours?: number;
+}
+
 export function generateEventsIcs(
   events: CleanEvent[],
   calendarName = 'Play Catalunya · Torneos Pokémon',
+  options?: GenerateIcsOptions,
 ): string {
-  const now = new Date();
-  const dtstamp = now.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
+  const stampDate = options?.dtstampIso ? new Date(options.dtstampIso) : new Date();
+  const dtstamp = stampDate.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
   const lines: string[] = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
@@ -177,8 +200,12 @@ export function generateEventsIcs(
     'METHOD:PUBLISH',
     `X-WR-CALNAME:${escapeIcs(calendarName)}`,
     'X-WR-TIMEZONE:Europe/Madrid',
-    ...EUROPE_MADRID_VTIMEZONE,
   ];
+  if (options?.refreshHours) {
+    lines.push(`REFRESH-INTERVAL;VALUE=DURATION:PT${options.refreshHours}H`);
+    lines.push(`X-PUBLISHED-TTL:PT${options.refreshHours}H`);
+  }
+  lines.push(...EUROPE_MADRID_VTIMEZONE);
 
   for (const ev of events) {
     const duration = ev.type === 'Cup' ? 6 : ev.type === 'Challenge' ? 4 : 3;

@@ -28,14 +28,14 @@ jobs:
       - name: Fetch and normalize live Catalunya events
         run: npm run sync
 
-      - name: Commit updated events JSON if changed
+      - name: Commit updated events JSON and ICS feed if changed
         run: |
-          if git diff --quiet public/data/events_clean.json; then
+          if git diff --quiet public/data/events_clean.json public/data/tcg-competitive.ics; then
             echo "No changes in Catalunya events."
           else
             git config user.name "playcatalunya-bot"
             git config user.email "playcatalunya-bot@users.noreply.github.com"
-            git add public/data/events_clean.json
+            git add public/data/events_clean.json public/data/tcg-competitive.ics
             git commit -m "chore(data): sync Catalunya Play! Pokémon events"
             git push
           fi

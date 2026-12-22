@@ -58,7 +58,15 @@ export function StoresDirectoryModal({
               {t.storesTitle} ({visible.length})
             </h2>
             <p style={{ margin: 0, fontSize: '0.82rem', color: 'var(--text-muted)' }}>
-              {t.storesSubtitle}
+              {t.storesSubtitle}{' '}
+              <a
+                href="https://github.com/6sergio/playcatalunya/issues/new?template=store-update.yml"
+                target="_blank"
+                rel="noreferrer"
+                style={{ color: 'var(--accent)', fontWeight: 600 }}
+              >
+                {t.reportStoreBtn} →
+              </a>
             </p>
           </div>
           <button className="btn btn-icon" onClick={onClose} aria-label="Cerrar">

@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
   Calendar as CalendarIcon,
+  CalendarRange,
   Clock,
-  Download,
   EyeOff,
   List,
   Moon,
   RotateCcw,
+  Rss,
   Search,
   Share2,
   Star,
@@ -19,6 +20,7 @@ import { EventModal } from './components/EventModal';
 import { ListView } from './components/ListView';
 import { MonthlyGrid } from './components/MonthlyGrid';
 import { StoresDirectoryModal } from './components/StoresDirectoryModal';
+import { SubscribeModal } from './components/SubscribeModal';
 import { WeeklyLeaguesModal } from './components/WeeklyLeaguesModal';
 import { TRANSLATIONS, type Locale } from './i18n/translations';
 import type { CleanEvent, EventKind, EventsPayload, GameCode, ProvinceZone } from './types/events';
@@ -27,10 +29,14 @@ import {
   downloadIcs,
   formatUpdatedAt,
   generateEventsIcs,
+  getUpcomingWeekendRange,
   parseIsoDate,
   sortEventsForDisplay,
   toIsoDate,
 } from './utils/calendar';
+
+const REPORT_STORE_URL =
+  'https://github.com/6sergio/playcatalunya/issues/new?template=store-update.yml';
 
 type GameFilter = 'ALL' | GameCode;
 type ProvinceFilter = 'ALL' | ProvinceZone;
@@ -53,6 +59,7 @@ function readInitialQuery() {
   const storeParam = params.get('store');
   const viewParam = params.get('view');
   const leaguesParam = params.get('leagues');
+  const weekendParam = params.get('weekend');
   const eventParam = params.get('event');
 
   return {
@@ -64,6 +71,7 @@ function readInitialQuery() {
     store: storeParam || null,
     view: (viewParam === 'calendar' || viewParam === 'list' ? viewParam : null) as ViewMode | null,
     includeLeagues: leaguesParam === '1',
+    weekendOnly: weekendParam === '1',
     eventId: eventParam || null,
   };
 }
@@ -114,6 +122,7 @@ export function App() {
   const [storeFilter, setStoreFilter] = useState<string>(initialQuery.store ?? 'ALL');
   const [favoriteStores, setFavoriteStores] = useState<Set<string>>(() => loadFavorites());
   const [favoritesOnly, setFavoritesOnly] = useState<boolean>(false);
+  const [weekendOnly, setWeekendOnly] = useState<boolean>(initialQuery.weekendOnly);
   const [hidePast, setHidePast] = useState<boolean>(true);
   const [searchText, setSearchText] = useState<string>('');
   const [viewMode, setViewMode] = useState<ViewMode>(() => {
@@ -123,6 +132,7 @@ export function App() {
 
   const today = useMemo(() => new Date(), []);
   const todayIso = useMemo(() => toIsoDate(today), [today]);
+  const weekendRange = useMemo(() => getUpcomingWeekendRange(todayIso), [todayIso]);
   const [calYear, setCalYear] = useState(today.getFullYear());
   const [calMonth, setCalMonth] = useState(today.getMonth());
 
@@ -130,6 +140,7 @@ export function App() {
   const [dayOverflow, setDayOverflow] = useState<{ iso: string; events: CleanEvent[] } | null>(null);
   const [showWeeklyModal, setShowWeeklyModal] = useState(false);
   const [showStoresModal, setShowStoresModal] = useState(false);
+  const [showSubscribeModal, setShowSubscribeModal] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
 
   const showToast = (msg: string) => {
@@ -163,12 +174,13 @@ export function App() {
     if (provinceFilter !== 'ALL') params.set('province', provinceFilter);
     if (storeFilter !== 'ALL') params.set('store', storeFilter);
     if (activeKinds.has('League')) params.set('leagues', '1');
+    if (weekendOnly) params.set('weekend', '1');
     if (viewMode !== defaultViewMode) params.set('view', viewMode);
     if (selectedEvent) params.set('event', selectedEvent.id);
     const qs = params.toString();
     const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
     window.history.replaceState(null, '', nextUrl);
-  }, [loading, locale, gameFilter, provinceFilter, storeFilter, activeKinds, viewMode, defaultViewMode, selectedEvent]);
+  }, [loading, locale, gameFilter, provinceFilter, storeFilter, activeKinds, weekendOnly, viewMode, defaultViewMode, selectedEvent]);
 
   useEffect(() => {
     let active = true;
@@ -222,6 +234,9 @@ export function App() {
     const query = searchText.trim().toLowerCase();
     return payload.events.filter((ev) => {
       if (hidePast && ev.date < todayIso) return false;
+      if (weekendOnly && (ev.date < weekendRange.startIso || ev.date > weekendRange.endIso)) {
+        return false;
+      }
       if (gameFilter !== 'ALL' && !ev.games.includes(gameFilter)) return false;
       if (!activeKinds.has(ev.type)) return false;
       if (provinceFilter !== 'ALL' && ev.province !== provinceFilter) return false;
@@ -236,6 +251,8 @@ export function App() {
   }, [
     payload,
     hidePast,
+    weekendOnly,
+    weekendRange,
     todayIso,
     gameFilter,
     activeKinds,
@@ -306,6 +323,7 @@ export function App() {
     provinceFilter !== 'ALL' ||
     storeFilter !== 'ALL' ||
     favoritesOnly ||
+    weekendOnly ||
     !hidePast ||
     !hasDefaultKinds ||
     searchText.trim().length > 0;
@@ -315,6 +333,7 @@ export function App() {
     setProvinceFilter('ALL');
     setStoreFilter('ALL');
     setFavoritesOnly(false);
+    setWeekendOnly(false);
     setHidePast(true);
     setSearchText('');
     setActiveKinds(new Set<EventKind>(['Cup', 'Challenge', 'Prerelease']));
@@ -433,10 +452,10 @@ export function App() {
                 </button>
                 <button
                   className="btn btn-sm btn-gold"
-                  onClick={handleExportFilteredIcs}
-                  disabled={filteredEvents.length === 0}
+                  onClick={() => setShowSubscribeModal(true)}
+                  disabled={!payload}
                 >
-                  <Download size={14} /> {t.exportIcsBtn}
+                  <Rss size={14} /> {t.subscribeBtn}
                 </button>
                 <button className="btn btn-sm" onClick={() => void copyShareUrl()}>
                   <Share2 size={14} /> {t.shareFilterBtn}
@@ -563,6 +582,23 @@ export function App() {
           </div>
 
           <div className="filter-group">
+            <button
+              className={`pill-toggle ${weekendOnly ? 'active-cup' : ''}`}
+              onClick={() => {
+                setWeekendOnly((v) => {
+                  const next = !v;
+                  if (next) {
+                    const start = parseIsoDate(weekendRange.startIso);
+                    setCalYear(start.getFullYear());
+                    setCalMonth(start.getMonth());
+                  }
+                  return next;
+                });
+              }}
+              title={`${weekendRange.startIso} → ${weekendRange.endIso}`}
+            >
+              <CalendarRange size={12} /> {t.weekendOnly}
+            </button>
             <button
               className={`pill-toggle ${favoritesOnly ? 'active-fav' : ''}`}
               onClick={() => {
@@ -697,8 +733,18 @@ export function App() {
         <div>
           <strong>Play Catalunya</strong> · {t.footerDisclaimer}
         </div>
-        <div className="mono">
-          {payload ? `${t.windowLabel} ${payload.region.windowStart} → ${payload.region.windowEnd}` : ''}
+        <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
+          <a
+            href={REPORT_STORE_URL}
+            target="_blank"
+            rel="noreferrer"
+            style={{ color: 'var(--accent)', fontWeight: 600 }}
+          >
+            {t.reportStoreBtn}
+          </a>
+          <span className="mono">
+            {payload ? `${t.windowLabel} ${payload.region.windowStart} → ${payload.region.windowEnd}` : ''}
+          </span>
         </div>
       </footer>
 
@@ -744,6 +790,16 @@ export function App() {
             setStoreFilter(storeName);
             setActiveKinds(new Set<EventKind>(['Cup', 'Challenge', 'Prerelease', 'League']));
           }}
+        />
+      )}
+
+      {showSubscribeModal && payload && (
+        <SubscribeModal
+          filteredCount={filteredEvents.length}
+          t={t}
+          onDownloadFilteredIcs={handleExportFilteredIcs}
+          onCopiedFeed={() => showToast(t.subscribeCopiedToast)}
+          onClose={() => setShowSubscribeModal(false)}
         />
       )}
 

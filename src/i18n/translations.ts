@@ -16,9 +16,23 @@ export interface Translations {
   darkMode: string;
   weeklyLeaguesBtn: string;
   storesDirectoryBtn: string;
+  subscribeBtn: string;
   exportIcsBtn: string;
   shareFilterBtn: string;
   copiedToast: string;
+  subscribeEyebrow: string;
+  subscribeTitle: string;
+  subscribeSubtitle: string;
+  subscribeAutoFeedLabel: string;
+  subscribeGoogle: string;
+  subscribeApple: string;
+  subscribeCopyFeed: string;
+  subscribeCopiedShort: string;
+  subscribeCopiedToast: string;
+  subscribeNote: string;
+  subscribeSnapshotLabel: string;
+  subscribeSnapshotDesc: (n: number) => string;
+  reportStoreBtn: string;
   statsCups: string;
   statsChallenges: string;
   statsPrereleases: string;
@@ -32,6 +46,7 @@ export interface Translations {
   filterAllStores: string;
   filterAllCatalunya: string;
   favoritesOnly: string;
+  weekendOnly: string;
   hidePastLabel: string;
   clearFilters: string;
   searchPlaceholder: string;
@@ -101,9 +116,25 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
     darkMode: 'Oscuro',
     weeklyLeaguesBtn: 'Ligas semanales',
     storesDirectoryBtn: 'Tiendas',
-    exportIcsBtn: 'Exportar .ics',
+    subscribeBtn: 'Suscribirse / .ics',
+    exportIcsBtn: 'Descargar .ics',
     shareFilterBtn: 'Compartir',
     copiedToast: 'Enlace copiado al portapapeles',
+    subscribeEyebrow: 'Sincronización automática · cada 6 horas',
+    subscribeTitle: 'Suscribirse al calendario de torneos',
+    subscribeSubtitle:
+      'Añade el feed oficial de Cups, Challenges y Prereleases TCG de Catalunya a tu calendario y recibe los nuevos torneos automáticamente.',
+    subscribeAutoFeedLabel: 'Suscripción en vivo (webcal / .ics)',
+    subscribeGoogle: 'Google Calendar',
+    subscribeApple: 'Apple / Outlook',
+    subscribeCopyFeed: 'Copiar URL feed',
+    subscribeCopiedShort: 'Copiado',
+    subscribeCopiedToast: 'URL del feed .ics copiada al portapapeles',
+    subscribeNote:
+      'Tu calendario refrescará automáticamente este enlace cada pocas horas sin tener que volver a descargarlo.',
+    subscribeSnapshotLabel: 'Exportación puntual (filtros actuales)',
+    subscribeSnapshotDesc: (n) => `Descarga un archivo .ics con los ${n} evento(s) visibles ahora mismo.`,
+    reportStoreBtn: 'Sugerir / corregir tienda',
     statsCups: 'Cups',
     statsChallenges: 'Challenges',
     statsPrereleases: 'Pre',
@@ -117,6 +148,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
     filterAllStores: 'Todas las tiendas',
     filterAllCatalunya: 'Toda Catalunya',
     favoritesOnly: 'Favoritas',
+    weekendOnly: 'Este finde',
     hidePastLabel: 'Ocultar pasados',
     clearFilters: 'Limpiar',
     searchPlaceholder: 'Buscar tienda o ciudad...',
@@ -209,9 +241,25 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
     darkMode: 'Fosc',
     weeklyLeaguesBtn: 'Lligues setmanals',
     storesDirectoryBtn: 'Botigues',
-    exportIcsBtn: 'Exportar .ics',
+    subscribeBtn: 'Subscriure’s / .ics',
+    exportIcsBtn: 'Descarregar .ics',
     shareFilterBtn: 'Compartir',
     copiedToast: 'Enllaç copiat al porta-retalls',
+    subscribeEyebrow: 'Sincronització automàtica · cada 6 hores',
+    subscribeTitle: 'Subscriure’s al calendari de tornejos',
+    subscribeSubtitle:
+      'Afegeix el feed oficial de Cups, Challenges i Prereleases TCG de Catalunya al teu calendari i rep els nous tornejos automàticament.',
+    subscribeAutoFeedLabel: 'Subscripció en directe (webcal / .ics)',
+    subscribeGoogle: 'Google Calendar',
+    subscribeApple: 'Apple / Outlook',
+    subscribeCopyFeed: 'Copiar URL feed',
+    subscribeCopiedShort: 'Copiat',
+    subscribeCopiedToast: 'URL del feed .ics copiada al porta-retalls',
+    subscribeNote:
+      'El teu calendari actualitzarà automàticament aquest enllaç cada poques hores sense haver de tornar-lo a descarregar.',
+    subscribeSnapshotLabel: 'Exportació puntual (filtres actuals)',
+    subscribeSnapshotDesc: (n) => `Descarrega un fitxer .ics amb els ${n} esdeveniment(s) visibles ara mateix.`,
+    reportStoreBtn: 'Suggerir / corregir botiga',
     statsCups: 'Cups',
     statsChallenges: 'Challenges',
     statsPrereleases: 'Pre',
@@ -225,6 +273,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
     filterAllStores: 'Totes les botigues',
     filterAllCatalunya: 'Tota Catalunya',
     favoritesOnly: 'Preferides',
+    weekendOnly: 'Aquest cap de setmana',
     hidePastLabel: 'Ocultar passats',
     clearFilters: 'Netejar',
     searchPlaceholder: 'Cercar botiga o ciutat...',

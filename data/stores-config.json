@@ -172,7 +172,13 @@
       "city": "La Llagosta",
       "instagram": "https://www.instagram.com/laordendelfriki/"
     },
-    "GEEKKAOS": { "name": "GeekKaos", "code": "GKK", "city": "Mataró" },
+    "GEEKKAOS": {
+      "name": "GeekKaos",
+      "code": "GKK",
+      "city": "Mataró",
+      "website": "https://geekkaos.com/",
+      "instagram": "https://www.instagram.com/geekkaos/"
+    },
     "DECKSDEN": {
       "name": "DecksDen",
       "code": "DDN",
@@ -227,7 +233,13 @@
       "city": "Barcelona",
       "website": "https://www.kaburi.es/"
     },
-    "MYTHIC, YOUR SHOP": { "name": "Mythic, Your Shop", "code": "MYS", "city": "Calella" },
+    "MYTHIC, YOUR SHOP": {
+      "name": "Mythic, Your Shop",
+      "code": "MYS",
+      "city": "Calella",
+      "website": "https://mythicyourshop.com/",
+      "instagram": "https://www.instagram.com/mythic_yourshop/"
+    },
     "LLIBRERIA KRITIK": {
       "name": "Llibreria Kritik",
       "code": "LLK",
@@ -249,9 +261,27 @@
       "website": "https://topdeckstore.es/",
       "instagram": "https://www.instagram.com/topdeck_store/"
     },
-    "NAIPS": { "name": "Naips", "code": "NAI", "city": "Palamós", "province": "Girona" },
-    "CALONGE CÒMICS": { "name": "Calonge Còmics", "code": "CAC", "city": "Calonge i Sant Antoni", "province": "Girona" },
-    "SHARKCARDS": { "name": "Sharkcards", "code": "SHC", "city": "Olot", "province": "Girona" },
+    "NAIPS": {
+      "name": "Naips",
+      "code": "NAI",
+      "city": "Palamós",
+      "province": "Girona",
+      "website": "https://www.naipsbcn.com/"
+    },
+    "CALONGE CÒMICS": {
+      "name": "Calonge Còmics",
+      "code": "CAC",
+      "city": "Calonge i Sant Antoni",
+      "province": "Girona",
+      "instagram": "https://www.instagram.com/calongecomics/"
+    },
+    "SHARKCARDS": {
+      "name": "Sharkcards",
+      "code": "SHC",
+      "city": "Olot",
+      "province": "Girona",
+      "website": "https://sharkcards.es/"
+    },
     "FREAKSHOW STORE": {
       "name": "Freakshow Store",
       "code": "FRE",
@@ -275,6 +305,13 @@
       "website": "https://www.monkeyworld13.com/",
       "instagram": "https://www.instagram.com/monkeyworld13/"
     },
-    "TIERKARDS": { "name": "Tierkards", "code": "TIE", "city": "Deltebre", "province": "Tarragona" }
+    "TIERKARDS": {
+      "name": "Tierkards",
+      "code": "TIE",
+      "city": "Deltebre",
+      "province": "Tarragona",
+      "website": "https://tierkards.com/",
+      "instagram": "https://www.instagram.com/tierkards/"
+    }
   }
 }

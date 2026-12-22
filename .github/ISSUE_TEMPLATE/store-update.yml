@@ -1,0 +1,57 @@
+name: Sugerir o corregir tienda
+description: Añade enlaces (web, Instagram, WhatsApp) o corrige datos de una tienda Play! Pokémon de Catalunya.
+title: "[Tienda] "
+labels: ["stores"]
+body:
+  - type: input
+    id: store_name
+    attributes:
+      label: Nombre de la tienda
+      placeholder: "Ej. Equilux Juegos"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: province
+    attributes:
+      label: Provincia / Zona
+      options:
+        - Barcelona ciudad
+        - Barcelona (Prov.)
+        - Girona
+        - Tarragona
+        - Lleida
+    validations:
+      required: true
+
+  - type: input
+    id: city
+    attributes:
+      label: Municipio
+      placeholder: "Ej. Santa Coloma de Gramenet"
+    validations:
+      required: true
+
+  - type: input
+    id: website
+    attributes:
+      label: Web oficial o página de preinscripción (opcional)
+      placeholder: "https://..."
+
+  - type: input
+    id: instagram
+    attributes:
+      label: Instagram (opcional)
+      placeholder: "https://www.instagram.com/..."
+
+  - type: input
+    id: whatsapp
+    attributes:
+      label: Grupo de WhatsApp / comunidad (opcional)
+      placeholder: "https://chat.whatsapp.com/..."
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Comentarios adicionales
+      placeholder: "Horario de ligas, corrección de dirección o cualquier detalle útil."
