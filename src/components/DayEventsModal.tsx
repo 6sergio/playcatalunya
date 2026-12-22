@@ -1,4 +1,5 @@
 import { X } from 'lucide-react';
+import { useModalBehavior } from '../hooks/useModalBehavior';
 import type { Translations } from '../i18n/translations';
 import type { CleanEvent } from '../types/events';
 import { EVENT_KIND_META, formatLongDate } from '../utils/calendar';
@@ -12,6 +13,8 @@ interface DayEventsModalProps {
 }
 
 export function DayEventsModal({ isoDate, events, t, onClose, onSelectEvent }: DayEventsModalProps) {
+  useModalBehavior(onClose);
+
   return (
     <div className="modal-overlay" role="dialog" aria-modal="true" aria-label={isoDate} onClick={onClose}>
       <div className="modal-box" onClick={(e) => e.stopPropagation()}>

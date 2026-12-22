@@ -13,6 +13,7 @@ import {
   Ticket,
   X,
 } from 'lucide-react';
+import { useModalBehavior } from '../hooks/useModalBehavior';
 import type { Translations } from '../i18n/translations';
 import type { CleanEvent } from '../types/events';
 import {
@@ -21,6 +22,7 @@ import {
   downloadIcs,
   formatLongDate,
   generateEventsIcs,
+  isSameUrl,
 } from '../utils/calendar';
 
 interface EventModalProps {
@@ -40,7 +42,11 @@ export function EventModal({
   onShareEvent,
   onClose,
 }: EventModalProps) {
+  useModalBehavior(onClose);
   const meta = EVENT_KIND_META[event.type];
+  const showSeparateWebsite = Boolean(
+    event.websiteUrl && !isSameUrl(event.websiteUrl, event.registrationUrl),
+  );
 
   return (
     <div className="modal-overlay" role="dialog" aria-modal="true" aria-label={event.name} onClick={onClose}>
@@ -201,7 +207,7 @@ export function EventModal({
               </a>
             )}
 
-            {event.websiteUrl && (
+            {showSeparateWebsite && event.websiteUrl && (
               <a className="btn btn-sm" href={event.websiteUrl} target="_blank" rel="noreferrer">
                 {t.storeWeb} <ExternalLink size={11} />
               </a>

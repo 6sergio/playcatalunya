@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { CleanEvent } from '../types/events';
-import { buildGoogleCalendarUrl, buildMonthGrid, generateEventsIcs } from './calendar';
+import { buildGoogleCalendarUrl, buildMonthGrid, generateEventsIcs, isSameUrl } from './calendar';
 
 const sampleEvent: CleanEvent = {
   id: 'ev-1',
@@ -45,9 +45,19 @@ describe('calendar utilities', () => {
 
     const ics = generateEventsIcs([sampleEvent]);
     expect(ics).toContain('BEGIN:VCALENDAR');
+    expect(ics).toContain('BEGIN:VTIMEZONE');
+    expect(ics).toContain('TZID:Europe/Madrid');
+    expect(ics).toContain('END:VTIMEZONE');
+    expect(ics).toContain('UID:ev-1@playcatalunya.vercel.app');
     expect(ics).toContain('DTSTART;TZID=Europe/Madrid:20270117T103000');
     expect(ics).toContain('DTEND;TZID=Europe/Madrid:20270117T163000');
     expect(ics).toContain('SUMMARY:[EQU] Cup · Equilux Juegos');
     expect(ics).toContain('END:VCALENDAR');
+  });
+
+  it('detects equivalent store URLs ignoring protocol, www, and trailing slash', () => {
+    expect(isSameUrl('https://www.ingeniobcn.com/', 'http://ingeniobcn.com')).toBe(true);
+    expect(isSameUrl('https://equiluxjuegos.com/torneos', 'https://equiluxjuegos.com/')).toBe(false);
+    expect(isSameUrl(null, 'https://equiluxjuegos.com/')).toBe(false);
   });
 });

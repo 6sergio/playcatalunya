@@ -1,7 +1,9 @@
 import { useState } from 'react';
 import { ExternalLink, Filter, Globe, Instagram, MapPin, MessageCircle, Star, Ticket, X } from 'lucide-react';
+import { useModalBehavior } from '../hooks/useModalBehavior';
 import type { Translations } from '../i18n/translations';
 import type { ProvinceZone, StoreSummary } from '../types/events';
+import { isSameUrl } from '../utils/calendar';
 
 interface StoresDirectoryModalProps {
   stores: StoreSummary[];
@@ -28,6 +30,7 @@ export function StoresDirectoryModal({
   onClose,
   onFilterStore,
 }: StoresDirectoryModalProps) {
+  useModalBehavior(onClose);
   const [province, setProvince] = useState<'ALL' | 'FAV' | ProvinceZone>('ALL');
 
   const visible =
@@ -153,7 +156,7 @@ export function StoresDirectoryModal({
                     <a className="btn btn-sm" href={store.mapsUrl} target="_blank" rel="noreferrer">
                       <MapPin size={12} /> Maps
                     </a>
-                    {store.registrationUrl && (
+                    {store.registrationUrl && !isSameUrl(store.registrationUrl, store.websiteUrl) && (
                       <a className="btn btn-sm" href={store.registrationUrl} target="_blank" rel="noreferrer">
                         <Ticket size={12} /> {t.registerLink}
                       </a>

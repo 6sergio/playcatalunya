@@ -81,6 +81,10 @@ function loadFavorites(): Set<string> {
 
 export function App() {
   const initialQuery = useMemo(() => readInitialQuery(), []);
+  const defaultViewMode = useMemo<ViewMode>(
+    () => (window.innerWidth <= 720 ? 'list' : 'calendar'),
+    [],
+  );
 
   const [payload, setPayload] = useState<EventsPayload | null>(null);
   const [loading, setLoading] = useState(true);
@@ -114,7 +118,7 @@ export function App() {
   const [searchText, setSearchText] = useState<string>('');
   const [viewMode, setViewMode] = useState<ViewMode>(() => {
     if (initialQuery.view) return initialQuery.view;
-    return window.innerWidth <= 720 ? 'list' : 'calendar';
+    return defaultViewMode;
   });
 
   const today = useMemo(() => new Date(), []);
@@ -150,19 +154,21 @@ export function App() {
     window.localStorage.setItem('play_cat_favorites', JSON.stringify(Array.from(favoriteStores)));
   }, [favoriteStores]);
 
-  // Sync key filters to URL cleanly without polluting history
+  // Sync key filters to URL cleanly without polluting history (wait until initial load completes so ?event= isn't wiped)
   useEffect(() => {
+    if (loading) return;
     const params = new URLSearchParams();
     if (locale !== 'es') params.set('lang', locale);
     if (gameFilter !== 'TCG') params.set('game', gameFilter);
     if (provinceFilter !== 'ALL') params.set('province', provinceFilter);
     if (storeFilter !== 'ALL') params.set('store', storeFilter);
     if (activeKinds.has('League')) params.set('leagues', '1');
+    if (viewMode !== defaultViewMode) params.set('view', viewMode);
     if (selectedEvent) params.set('event', selectedEvent.id);
     const qs = params.toString();
     const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
     window.history.replaceState(null, '', nextUrl);
-  }, [locale, gameFilter, provinceFilter, storeFilter, activeKinds, selectedEvent]);
+  }, [loading, locale, gameFilter, provinceFilter, storeFilter, activeKinds, viewMode, defaultViewMode, selectedEvent]);
 
   useEffect(() => {
     let active = true;
@@ -289,11 +295,19 @@ export function App() {
     return payload.stores.filter((s) => s.province === provinceFilter);
   }, [payload, provinceFilter]);
 
+  const hasDefaultKinds =
+    activeKinds.size === 3 &&
+    activeKinds.has('Cup') &&
+    activeKinds.has('Challenge') &&
+    activeKinds.has('Prerelease');
+
   const hasCustomFilters =
     gameFilter !== 'TCG' ||
     provinceFilter !== 'ALL' ||
     storeFilter !== 'ALL' ||
     favoritesOnly ||
+    !hidePast ||
+    !hasDefaultKinds ||
     searchText.trim().length > 0;
 
   const resetFilters = () => {
@@ -301,6 +315,7 @@ export function App() {
     setProvinceFilter('ALL');
     setStoreFilter('ALL');
     setFavoritesOnly(false);
+    setHidePast(true);
     setSearchText('');
     setActiveKinds(new Set<EventKind>(['Cup', 'Challenge', 'Prerelease']));
   };

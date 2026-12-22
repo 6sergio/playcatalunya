@@ -131,6 +131,38 @@ export function buildGoogleCalendarUrl(ev: CleanEvent): string {
   return `https://calendar.google.com/calendar/render?${params.toString()}`;
 }
 
+export function isSameUrl(a: string | null | undefined, b: string | null | undefined): boolean {
+  if (!a || !b) return false;
+  const normalize = (u: string) =>
+    u
+      .trim()
+      .toLowerCase()
+      .replace(/^https?:\/\/(www\.)?/, '')
+      .replace(/\/+$/, '');
+  return normalize(a) === normalize(b);
+}
+
+const EUROPE_MADRID_VTIMEZONE = [
+  'BEGIN:VTIMEZONE',
+  'TZID:Europe/Madrid',
+  'X-LIC-LOCATION:Europe/Madrid',
+  'BEGIN:DAYLIGHT',
+  'TZOFFSETFROM:+0100',
+  'TZOFFSETTO:+0200',
+  'TZNAME:CEST',
+  'DTSTART:19700329T020000',
+  'RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU',
+  'END:DAYLIGHT',
+  'BEGIN:STANDARD',
+  'TZOFFSETFROM:+0200',
+  'TZOFFSETTO:+0100',
+  'TZNAME:CET',
+  'DTSTART:19701025T030000',
+  'RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU',
+  'END:STANDARD',
+  'END:VTIMEZONE',
+];
+
 export function generateEventsIcs(
   events: CleanEvent[],
   calendarName = 'Play Catalunya · Torneos Pokémon',
@@ -145,6 +177,7 @@ export function generateEventsIcs(
     'METHOD:PUBLISH',
     `X-WR-CALNAME:${escapeIcs(calendarName)}`,
     'X-WR-TIMEZONE:Europe/Madrid',
+    ...EUROPE_MADRID_VTIMEZONE,
   ];
 
   for (const ev of events) {
@@ -164,7 +197,7 @@ export function generateEventsIcs(
       .join('\n');
 
     lines.push('BEGIN:VEVENT');
-    lines.push(`UID:${escapeIcs(ev.id)}@play-catalunya.local`);
+    lines.push(`UID:${escapeIcs(ev.id)}@playcatalunya.vercel.app`);
     lines.push(`DTSTAMP:${dtstamp}`);
     lines.push(`DTSTART;TZID=Europe/Madrid:${compactDateTime(ev.date, ev.time)}`);
     lines.push(`DTEND;TZID=Europe/Madrid:${compactDateTime(end.date, end.time)}`);

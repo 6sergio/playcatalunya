@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { ExternalLink, MapPin, X } from 'lucide-react';
+import { useModalBehavior } from '../hooks/useModalBehavior';
 import type { Translations } from '../i18n/translations';
 import type { ProvinceZone, WeeklyLeagueSlot } from '../types/events';
 
@@ -18,6 +19,7 @@ const PROVINCES: ProvinceZone[] = [
 ];
 
 export function WeeklyLeaguesModal({ weeklyLeagues, t, onClose }: WeeklyLeaguesModalProps) {
+  useModalBehavior(onClose);
   const [province, setProvince] = useState<'ALL' | ProvinceZone>('ALL');
 
   return (

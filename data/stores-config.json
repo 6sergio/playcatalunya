@@ -88,7 +88,13 @@
       "city": "Terrassa",
       "website": "https://origenjuegos.com/"
     },
-    "TCG LEGACY": { "name": "TCG Legacy", "code": "LEG", "city": "Pallejà" },
+    "TCG LEGACY": {
+      "name": "TCG Legacy",
+      "code": "LEG",
+      "city": "Pallejà",
+      "website": "https://www.tcg-legacy.com/",
+      "instagram": "https://www.instagram.com/tcg.legacy/"
+    },
     "NIKOCHAN ARENA": {
       "name": "Nikochan Arena",
       "code": "NIK",
@@ -120,13 +126,52 @@
       "website": "https://gameria.es/",
       "instagram": "https://www.instagram.com/gameria.es/"
     },
-    "OCIO CENTRAL": { "name": "Ocio Central", "code": "OCI", "city": "Sant Cugat del Vallès" },
-    "EL CAU LÚDIC": { "name": "El Cau Lúdic", "code": "CAU", "city": "Palau-solità i Plegamans" },
-    "VA DE JOCS": { "name": "Va de Jocs", "code": "VDJ", "city": "Mataró" },
-    "LALUNA PREMIA": { "name": "LaLuna Premià", "code": "LAL", "city": "Premià de Mar" },
-    "LALUNA PREMIÀ": { "name": "LaLuna Premià", "code": "LAL", "city": "Premià de Mar" },
-    "SHARK GAMES ST.BOI": { "name": "Shark Games Sant Boi", "code": "SHK", "city": "Sant Boi de Llobregat" },
-    "LA ORDEN DEL FRIKI": { "name": "La Orden del Friki", "code": "ODF", "city": "La Llagosta" },
+    "OCIO CENTRAL": {
+      "name": "Ocio Central",
+      "code": "OCI",
+      "city": "Sant Cugat del Vallès",
+      "website": "https://ociocentral.com/"
+    },
+    "EL CAU LÚDIC": {
+      "name": "El Cau Lúdic",
+      "code": "CAU",
+      "city": "Palau-solità i Plegamans",
+      "website": "https://elcauludic.com/",
+      "instagram": "https://www.instagram.com/elcauludic/"
+    },
+    "VA DE JOCS": {
+      "name": "Va de Jocs",
+      "code": "VDJ",
+      "city": "Mataró",
+      "website": "https://vadejocs.es/",
+      "instagram": "https://www.instagram.com/vadejocs/"
+    },
+    "LALUNA PREMIA": {
+      "name": "LaLuna Premià",
+      "code": "LAL",
+      "city": "Premià de Mar",
+      "website": "https://lalunapremia.com/",
+      "instagram": "https://www.instagram.com/laluna.premia/"
+    },
+    "LALUNA PREMIÀ": {
+      "name": "LaLuna Premià",
+      "code": "LAL",
+      "city": "Premià de Mar",
+      "website": "https://lalunapremia.com/",
+      "instagram": "https://www.instagram.com/laluna.premia/"
+    },
+    "SHARK GAMES ST.BOI": {
+      "name": "Shark Games Sant Boi",
+      "code": "SHK",
+      "city": "Sant Boi de Llobregat",
+      "website": "https://shark.games/"
+    },
+    "LA ORDEN DEL FRIKI": {
+      "name": "La Orden del Friki",
+      "code": "ODF",
+      "city": "La Llagosta",
+      "instagram": "https://www.instagram.com/laordendelfriki/"
+    },
     "GEEKKAOS": { "name": "GeekKaos", "code": "GKK", "city": "Mataró" },
     "DECKSDEN": {
       "name": "DecksDen",
@@ -135,12 +180,47 @@
       "website": "https://decksden.es/",
       "instagram": "https://www.instagram.com/decksden/"
     },
-    "D20 JOCS": { "name": "D20 Jocs", "code": "D20", "city": "Mataró" },
-    "LA TIENDA SCUM": { "name": "La Tienda Scum", "code": "SCM", "city": "Barcelona" },
-    "LUDOKAI": { "name": "Ludokai", "code": "LUD", "city": "La Garriga" },
-    "INFERNAL FORGE": { "name": "Infernal Forge", "code": "IFG", "city": "Barcelona" },
-    "TOREKA GAMES": { "name": "Toreka Games", "code": "TOR", "city": "Granollers" },
-    "LA MÀQUINA DEL TEMPS": { "name": "La Màquina del Temps", "code": "MAT", "city": "Badalona" },
+    "D20 JOCS": {
+      "name": "D20 Jocs",
+      "code": "D20",
+      "city": "Mataró",
+      "website": "https://topdeck.gg/u/d20jocs",
+      "instagram": "https://www.instagram.com/d20jocs/"
+    },
+    "LA TIENDA SCUM": {
+      "name": "La Tienda Scum",
+      "code": "SCM",
+      "city": "Barcelona",
+      "website": "https://latiendascum.com/",
+      "instagram": "https://www.instagram.com/latiendascum/"
+    },
+    "LUDOKAI": {
+      "name": "Ludokai",
+      "code": "LUD",
+      "city": "La Garriga",
+      "website": "https://ludokai.com/",
+      "instagram": "https://www.instagram.com/ludokai_lagarriga/"
+    },
+    "INFERNAL FORGE": {
+      "name": "Infernal Forge",
+      "code": "IFG",
+      "city": "Barcelona",
+      "instagram": "https://www.instagram.com/infernal_forge/"
+    },
+    "TOREKA GAMES": {
+      "name": "Toreka Games",
+      "code": "TOR",
+      "city": "Granollers",
+      "website": "https://linktr.ee/torekagames",
+      "instagram": "https://www.instagram.com/torekagames/"
+    },
+    "LA MÀQUINA DEL TEMPS": {
+      "name": "La Màquina del Temps",
+      "code": "MAT",
+      "city": "Badalona",
+      "website": "https://lamaquinadeltemps.com/",
+      "instagram": "https://www.instagram.com/lamaquinadeltemps/"
+    },
     "KABURI": {
       "name": "Kaburi",
       "code": "KAB",
@@ -148,7 +228,12 @@
       "website": "https://www.kaburi.es/"
     },
     "MYTHIC, YOUR SHOP": { "name": "Mythic, Your Shop", "code": "MYS", "city": "Calella" },
-    "LLIBRERIA KRITIK": { "name": "Llibreria Kritik", "code": "LLK", "city": "Vic" },
+    "LLIBRERIA KRITIK": {
+      "name": "Llibreria Kritik",
+      "code": "LLK",
+      "city": "Vic",
+      "website": "https://kritikvic.jimdosite.com/"
+    },
     "DYSTOPIAN HOBBIES": {
       "name": "Dystopian Hobbies",
       "code": "DYH",
