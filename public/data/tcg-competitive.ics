@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:18c49787-e205-478b-8f1d-23963fd73a46@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261203T180000
 DTEND;TZID=Europe/Madrid:20261204T000000
 SUMMARY:[ENC] Cup · El Encuentro
@@ -37,7 +37,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:31ec50fb-c6e4-4cdb-9855-775a0229e603@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261210T173000
 DTEND;TZID=Europe/Madrid:20261210T213000
 SUMMARY:[LUD] Challenge · Ludokai
@@ -47,7 +47,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:58d195c7-4aa5-429e-8790-ae8e9de6a7a0@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261210T180000
 DTEND;TZID=Europe/Madrid:20261210T220000
 SUMMARY:[ENC] Challenge · El Encuentro
@@ -57,7 +57,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:df81af93-bd02-49b4-ac5f-3a3cc77047f9@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261212T160000
 DTEND;TZID=Europe/Madrid:20261212T200000
 SUMMARY:[ING] Challenge · inGenio BCN Games
@@ -67,7 +67,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:7140e758-8485-4201-b321-b732dfa4ec16@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261212T163000
 DTEND;TZID=Europe/Madrid:20261212T203000
 SUMMARY:[GAM] Challenge · Gameria
@@ -77,7 +77,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:d5d5854e-8a6b-4655-a942-ebeb674f8bd6@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261212T173000
 DTEND;TZID=Europe/Madrid:20261212T213000
 SUMMARY:[HOM] Challenge · Homoludicus Granollers
@@ -87,7 +87,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:2271be04-7a73-4258-8eef-cbecdb8c370f@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261213T100000
 DTEND;TZID=Europe/Madrid:20261213T160000
 SUMMARY:[LLK] Cup · Llibreria Kritik
@@ -97,7 +97,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:47ad9c38-61f1-4a41-a328-a1c8e1d18cdc@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261213T170000
 DTEND;TZID=Europe/Madrid:20261213T210000
 SUMMARY:[LLK] Challenge · Llibreria Kritik
@@ -107,7 +107,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:fb5da692-df29-469f-b52b-0aa50ebdcbbb@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261213T170000
 DTEND;TZID=Europe/Madrid:20261213T210000
 SUMMARY:[ORI] Challenge · Origen Juegos
@@ -117,7 +117,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:a30fb93b-1763-4d4b-bb7e-c94a5b5ac3e4@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261215T173000
 DTEND;TZID=Europe/Madrid:20261215T213000
 SUMMARY:[NIK] Challenge · Nikochan Arena
@@ -127,7 +127,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:54adc699-b50c-4e70-9294-df7297220030@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261216T173000
 DTEND;TZID=Europe/Madrid:20261216T213000
 SUMMARY:[VAN] Challenge · Vanilla Games
@@ -137,7 +137,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:ccb7ff33-d954-433a-8595-5cc8f45fd0f7@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261217T170000
 DTEND;TZID=Europe/Madrid:20261217T210000
 SUMMARY:[MON] Challenge · Monster Cards
@@ -147,7 +147,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:dba7d68d-d515-42d6-8709-ea5c4276c280@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261217T180000
 DTEND;TZID=Europe/Madrid:20261217T220000
 SUMMARY:[VDJ] Challenge · Va de Jocs
@@ -157,7 +157,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:503f09f2-cffa-4ca8-b06e-e18759f3c7c4@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261219T100000
 DTEND;TZID=Europe/Madrid:20261219T140000
 SUMMARY:[DCK] Challenge · DeckTCG
@@ -167,7 +167,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:be74e5b3-909c-4c6b-be78-b98e45a7e100@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261219T100000
 DTEND;TZID=Europe/Madrid:20261219T160000
 SUMMARY:[LAL] Cup · LaLuna Premià
@@ -177,7 +177,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:8d190d9f-3176-49ff-98f9-4c17f8e16ad9@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261219T103000
 DTEND;TZID=Europe/Madrid:20261219T143000
 SUMMARY:[MAT] Challenge · La Màquina del Temps
@@ -187,7 +187,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:7547e8a4-dfd4-4037-91c5-2f443625aa5b@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261219T160000
 DTEND;TZID=Europe/Madrid:20261219T200000
 SUMMARY:[SCM] Challenge · La Tienda Scum
@@ -197,7 +197,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:1ce82af8-20a5-449f-acd5-5901a44b4a7b@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261220T100000
 DTEND;TZID=Europe/Madrid:20261220T160000
 SUMMARY:[FRE] Cup · Freakshow Store
@@ -207,7 +207,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:246eae52-a281-4055-b686-fa1921054d25@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261220T103000
 DTEND;TZID=Europe/Madrid:20261220T143000
 SUMMARY:[UNB] Challenge · Universe TCG Barberà
@@ -217,7 +217,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:18691e4f-e4e6-477c-b3a6-edf2c1e435b8@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261220T104500
 DTEND;TZID=Europe/Madrid:20261220T164500
 SUMMARY:[EQU] Cup · Equilux Juegos
@@ -227,7 +227,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:a7cd2c91-432a-4fe8-9371-e88cceed1bb6@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261220T163000
 DTEND;TZID=Europe/Madrid:20261220T203000
 SUMMARY:[FRE] Challenge · Freakshow Store
@@ -237,7 +237,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:bf4216f8-341e-473e-b1c0-c98cee344272@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261220T170000
 DTEND;TZID=Europe/Madrid:20261220T210000
 SUMMARY:[EQU] Challenge · Equilux Juegos
@@ -247,7 +247,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:e02691fd-be79-4fc3-b7dc-bc48404b9293@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261221T170000
 DTEND;TZID=Europe/Madrid:20261221T210000
 SUMMARY:[NAI] Challenge · Naips
@@ -257,7 +257,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:617fa7a9-73ff-429b-8fca-729ed0605035@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261222T170000
 DTEND;TZID=Europe/Madrid:20261222T210000
 SUMMARY:[TOP] Challenge · Topdeck Store
@@ -266,8 +266,18 @@ DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Girona\nID: 26-12-016855\nPl
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016855/
 END:VEVENT
 BEGIN:VEVENT
+UID:4b48d6f5-1407-4e8c-abeb-d4a37d6d05c1@playcatalunya.vercel.app
+DTSTAMP:20261223T060235Z
+DTSTART;TZID=Europe/Madrid:20261222T173000
+DTEND;TZID=Europe/Madrid:20261222T213000
+SUMMARY:[CAC] Challenge · Calonge Còmics
+LOCATION:Calonge Còmics\, CARRER MAJOR\, 27\, 17251 CALONGE\, GIRONA\, SPAIN
+DESCRIPTION:Tipo: Challenge\nJuego: TCG\nProvincia: Girona\nID: 26-12-022946\nPlay! Pokémon: https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-022946/
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-022946/
+END:VEVENT
+BEGIN:VEVENT
 UID:fec79168-3db8-4147-9951-be40be2067e0@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261222T173000
 DTEND;TZID=Europe/Madrid:20261222T213000
 SUMMARY:[UNI] Challenge · Universe TCG
@@ -277,7 +287,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:19047932-8f1d-48da-b5cb-aaa0558b392c@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261222T183000
 DTEND;TZID=Europe/Madrid:20261222T223000
 SUMMARY:[MKW] Challenge · Monkeyworld13
@@ -287,7 +297,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:e9df64f1-3424-48ea-8c11-63e4ab447b15@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261227T100000
 DTEND;TZID=Europe/Madrid:20261227T160000
 SUMMARY:[DYH] Cup · Dystopian Hobbies
@@ -297,7 +307,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:8e1eb25f-2bbf-4c6e-8123-e4d614a499e5@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261227T163000
 DTEND;TZID=Europe/Madrid:20261227T203000
 SUMMARY:[DYH] Challenge · Dystopian Hobbies
@@ -307,7 +317,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:9de73b9a-2ece-4103-981b-1699e1a5e156@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261227T173000
 DTEND;TZID=Europe/Madrid:20261227T213000
 SUMMARY:[D20] Challenge · D20 Jocs
@@ -317,7 +327,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:93350bf6-96f5-4c45-b515-ad207eb3e0f9@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261228T173000
 DTEND;TZID=Europe/Madrid:20261228T213000
 SUMMARY:[MYS] Challenge · Mythic\, Your Shop
@@ -327,7 +337,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:599a3ad3-e6cc-41b8-9660-ea9c8d9b4aca@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20261229T173000
 DTEND;TZID=Europe/Madrid:20261229T213000
 SUMMARY:[HAM] Challenge · Hamelin Games
@@ -337,7 +347,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:6a1ce964-f537-401d-bfb6-12d974599106@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270102T100000
 DTEND;TZID=Europe/Madrid:20270102T160000
 SUMMARY:[DCK] Cup · DeckTCG
@@ -347,7 +357,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:88902e37-5c90-41a8-9d32-ec77b7c7727a@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270102T100000
 DTEND;TZID=Europe/Madrid:20270102T160000
 SUMMARY:[NAI] Cup · Naips
@@ -357,7 +367,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:f0cd0478-01b2-4ceb-8830-75b022db9384@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270102T103000
 DTEND;TZID=Europe/Madrid:20270102T163000
 SUMMARY:[ING] Cup · inGenio BCN Games
@@ -367,7 +377,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:b2a0dd45-dcf2-47f3-8570-d5f7ca223ee5@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270110T103000
 DTEND;TZID=Europe/Madrid:20270110T163000
 SUMMARY:[MYS] Cup · Mythic\, Your Shop
@@ -377,7 +387,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:ee284803-e857-4964-a30f-baf4bf30f464@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270110T163000
 DTEND;TZID=Europe/Madrid:20270110T203000
 SUMMARY:[MYS] Challenge · Mythic\, Your Shop
@@ -387,7 +397,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:5d4a258c-e2e0-4a5a-ab8f-e25affd8f1ce@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270114T180000
 DTEND;TZID=Europe/Madrid:20270114T220000
 SUMMARY:[ENC] Challenge · El Encuentro
@@ -397,7 +407,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:21ca6724-89fe-49cf-adc9-3270217559bd@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270115T170000
 DTEND;TZID=Europe/Madrid:20270115T210000
 SUMMARY:[MAT] Challenge · La Màquina del Temps
@@ -407,7 +417,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:e588a6e3-3646-4d90-aa61-e5881e8acbf7@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270115T170000
 DTEND;TZID=Europe/Madrid:20270115T210000
 SUMMARY:[NAI] Challenge · Naips
@@ -417,7 +427,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:85fa1349-ba16-4c8e-80cc-5b9fc03690a2@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270116T100000
 DTEND;TZID=Europe/Madrid:20270116T160000
 SUMMARY:[HOM] Cup · Homoludicus Granollers
@@ -427,7 +437,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:c3b8c74a-8e12-477f-85ce-aef262a1831d@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270116T100000
 DTEND;TZID=Europe/Madrid:20270116T160000
 SUMMARY:[LEG] Cup · TCG Legacy
@@ -437,7 +447,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:9431f5cd-d557-4b01-b477-c32f65f0d57c@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270116T110000
 DTEND;TZID=Europe/Madrid:20270116T170000
 SUMMARY:[MON] Cup · Monster Cards
@@ -447,7 +457,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
 END:VEVENT
 BEGIN:VEVENT
 UID:d7ae4d27-03d7-4a6a-9f60-8a0fa9506406@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270116T170000
 DTEND;TZID=Europe/Madrid:20270116T210000
 SUMMARY:[LLK] Challenge · Llibreria Kritik
@@ -457,7 +467,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:47090e78-bc2c-4ade-baaa-283151f49e1c@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270116T170000
 DTEND;TZID=Europe/Madrid:20270116T230000
 SUMMARY:[MON] Cup · Monster Cards
@@ -467,7 +477,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:90361deb-71ee-4a10-8e7d-04055b1e004e@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270116T173000
 DTEND;TZID=Europe/Madrid:20270116T213000
 SUMMARY:[HOM] Challenge · Homoludicus Granollers
@@ -477,7 +487,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:f4b61643-f85c-40c8-8715-71a84b2afe67@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270120T173000
 DTEND;TZID=Europe/Madrid:20270120T213000
 SUMMARY:[VAN] Challenge · Vanilla Games
@@ -487,7 +497,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:4c246356-d362-42bb-8640-c1c7ea489dfb@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270123T100000
 DTEND;TZID=Europe/Madrid:20270123T140000
 SUMMARY:[DCK] Challenge · DeckTCG
@@ -497,7 +507,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:e58f47e9-a51d-49b8-b173-364d734897ee@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270206T100000
 DTEND;TZID=Europe/Madrid:20270206T160000
 SUMMARY:[TOP] Cup · Topdeck Store
@@ -507,7 +517,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:1ae49919-8e16-4b9e-baa0-a8a93b02c6d0@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270209T173000
 DTEND;TZID=Europe/Madrid:20270209T213000
 SUMMARY:[VAN] Challenge · Vanilla Games
@@ -517,7 +527,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:90b010f8-51a5-4974-a4fd-d23db42d6f9d@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270211T180000
 DTEND;TZID=Europe/Madrid:20270211T220000
 SUMMARY:[ENC] Challenge · El Encuentro
@@ -527,7 +537,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:59ec7c9e-6d39-4e19-ae95-8705e899de12@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270213T100000
 DTEND;TZID=Europe/Madrid:20270213T160000
 SUMMARY:[MAT] Cup · La Màquina del Temps
@@ -537,7 +547,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:34a878c7-3f50-4053-900a-bb06edcac9ea@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270213T170000
 DTEND;TZID=Europe/Madrid:20270213T210000
 SUMMARY:[MAT] Challenge · La Màquina del Temps
@@ -547,7 +557,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:4f0d9b16-8a44-43a9-8496-76b2a7e9f6be@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270214T103000
 DTEND;TZID=Europe/Madrid:20270214T143000
 SUMMARY:[MYS] Challenge · Mythic\, Your Shop
@@ -557,7 +567,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:0dc6faa6-ea2f-4ebd-9386-5b0fd6de7b6f@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270220T100000
 DTEND;TZID=Europe/Madrid:20270220T140000
 SUMMARY:[DCK] Challenge · DeckTCG
@@ -567,7 +577,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:0e45abce-5d7a-4a02-90b6-bdf7be0ef7cf@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270227T100000
 DTEND;TZID=Europe/Madrid:20270227T160000
 SUMMARY:[SCM] Cup · La Tienda Scum
@@ -577,7 +587,7 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:1b4263dd-c2c1-484e-8b0b-18ded4ebd08c@playcatalunya.vercel.app
-DTSTAMP:20261222T192122Z
+DTSTAMP:20261223T060235Z
 DTSTART;TZID=Europe/Madrid:20270227T103500
 DTEND;TZID=Europe/Madrid:20270227T163500
 SUMMARY:[VAN] Cup · Vanilla Games
